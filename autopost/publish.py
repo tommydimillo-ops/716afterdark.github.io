@@ -86,7 +86,7 @@ def load_token():
         except Exception as e:  # wrong key or damaged file: fall back to the secret
             log(f"Stored token unreadable ({e}); using IG_TOKEN secret")
     if not BOOT_TOKEN:
-        raise SystemExit("No Instagram token: add the IG_TOKEN secret in GitHub.")
+        return None, "none"
     return BOOT_TOKEN, "secret"
 
 
@@ -260,6 +260,11 @@ def save(item, path):
 
 def run(check_only=False):
     tok, source = load_token()
+    if not tok:
+        log("No Instagram token yet (add the IG_TOKEN secret). Nothing posted.")
+        if check_only:
+            sys.exit(1)
+        return
     me = api("GET", "me", tok, fields="user_id,username")
     uid = me.get("user_id") or me.get("id")
     log(f"Logged in as @{me.get('username')} ({uid}), token from {source}")
