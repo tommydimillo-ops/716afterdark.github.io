@@ -40,7 +40,7 @@ QUEUE_DIR = Path(os.environ.get("QUEUE_DIR", "q"))
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 BRANCH = os.environ.get("QUEUE_BRANCH", "autopost")
 TOKEN_KEY = os.environ.get("TOKEN_KEY", "")
-BOOT_TOKEN = os.environ.get("IG_TOKEN", "").strip()
+BOOT_TOKEN = os.environ.get("IG_TOKEN", "").strip().strip("\"'").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 MAX_ATTEMPTS = 3
 LATE_LIMIT_H = 6          # never post something more than 6 h late
