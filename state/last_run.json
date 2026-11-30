@@ -1,8 +1,11 @@
 {
- "at": "2026-11-30T16:13:41.995638+00:00",
- "posted": 0,
+ "at": "2026-11-30T16:58:51.004535+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[16:13:41] Logged in as @716afterdark (17841434504160209), token from stored"
+  "[16:54:18] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[16:54:18] Waiting until 2026-11-30T12:45:00-05:00 for 3 upcoming item(s)",
+  "[16:57:01] Posting 2026-11-30-this-week-in-buffalo (carousel)",
+  "[16:58:49]   posted https://www.instagram.com/p/DgX41wsG4Nz/"
  ]
 }
