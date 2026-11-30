@@ -47,6 +47,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           QUEUE_DIR: q
         run: |
           pip install -q requests

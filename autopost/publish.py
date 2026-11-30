@@ -35,7 +35,10 @@ from pathlib import Path
 
 import requests
 
-GRAPH = "https://graph.instagram.com"
+GRAPH = "https://graph.instagram.com"   # switched to graph.facebook.com for EAA (unified login) tokens
+IG_USER_ID = os.environ.get("IG_USER_ID", "").strip() or "17841434504160209"  # @716afterdark
+APP_ID = os.environ.get("META_APP_ID", "").strip()
+APP_SECRET = os.environ.get("META_APP_SECRET", "").strip()
 QUEUE_DIR = Path(os.environ.get("QUEUE_DIR", "q"))
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 BRANCH = os.environ.get("QUEUE_BRANCH", "autopost")
@@ -107,6 +110,8 @@ def maybe_refresh(tok, source):
     last = parse_time(meta["refreshed_at"]) if meta.get("refreshed_at") else None
     if source == "stored" and last and now() - last < dt.timedelta(days=5):
         return tok
+    if not tok.startswith("IG"):
+        return refresh_fb(tok, source)
     r = requests.get(f"{GRAPH}/refresh_access_token",
                      params={"grant_type": "ig_refresh_token", "access_token": tok}, timeout=30)
     if r.ok and r.json().get("access_token"):
@@ -117,6 +122,35 @@ def maybe_refresh(tok, source):
     log(f"Token refresh skipped/failed: {r.status_code} {r.text[:200]}")
     if source == "secret" and TOKEN_KEY:
         save_token(tok, 0)  # store it anyway so later runs read the repo copy
+    return tok
+
+
+def refresh_fb(tok, source):
+    """EAA tokens (Instagram API with unified login) refresh through the Facebook Graph."""
+    if APP_ID and APP_SECRET:
+        r = requests.get("https://graph.facebook.com/oauth/access_token", params={
+            "grant_type": "fb_exchange_token", "client_id": APP_ID,
+            "client_secret": APP_SECRET, "fb_exchange_token": tok}, timeout=30)
+        if r.ok and r.json().get("access_token"):
+            new = r.json()["access_token"]
+            save_token(new, r.json().get("expires_in") or 60 * 86400)
+            log("Token refreshed (valid ~60 more days)")
+            return new
+        log(f"Token refresh failed: {r.status_code} {r.text[:200]}")
+    else:
+        log("META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself")
+    # record when it expires so the sync task can warn Tommy
+    try:
+        d = requests.get("https://graph.facebook.com/debug_token",
+                         params={"input_token": tok, "access_token": tok}, timeout=30).json().get("data", {})
+        exp = d.get("expires_at") or d.get("data_access_expires_at")
+        if exp:
+            left = (dt.datetime.fromtimestamp(exp, dt.timezone.utc) - now()).days
+            log(f"Token expires in {left} days")
+    except Exception:
+        pass
+    if source == "secret" and TOKEN_KEY:
+        save_token(tok, 0)
     return tok
 
 
@@ -259,14 +293,21 @@ def save(item, path):
 # ---------------- main ----------------
 
 def run(check_only=False):
+    global GRAPH
     tok, source = load_token()
+    if tok and not tok.startswith("IG"):
+        GRAPH = "https://graph.facebook.com"
     if not tok:
         log("No Instagram token yet (add the IG_TOKEN secret). Nothing posted.")
         if check_only:
             sys.exit(1)
         return
-    me = api("GET", "me", tok, fields="user_id,username")
-    uid = me.get("user_id") or me.get("id")
+    if GRAPH.endswith("instagram.com"):
+        me = api("GET", "me", tok, fields="user_id,username")
+        uid = me.get("user_id") or me.get("id")
+    else:
+        uid = IG_USER_ID
+        me = api("GET", uid, tok, fields="username")
     log(f"Logged in as @{me.get('username')} ({uid}), token from {source}")
     if check_only:
         return
