@@ -275,6 +275,26 @@ def run(check_only=False):
 
     qdir = QUEUE_DIR / "queue"
     items = sorted(qdir.glob("*.json")) if qdir.exists() else []
+
+    # GitHub's cron is unreliable, so a run also waits for items due in the
+    # next WAIT_MIN minutes (runs are started hourly by the sync task's tick).
+    wait_min = int(os.environ.get("WAIT_MIN", "75"))
+    soon = []
+    for path in items:
+        it = json.loads(path.read_text())
+        if it.get("status", "queued") == "queued":
+            w = parse_time(it["post_at"])
+            if now() < w <= now() + dt.timedelta(minutes=wait_min):
+                soon.append(w)
+    if soon and not DRY_RUN:
+        last = max(soon)
+        log(f"Waiting until {last.isoformat()} for {len(soon)} upcoming item(s)")
+        while now() < last:
+            nxt = min([w for w in soon if w > now()] or [last])
+            time.sleep(max(1, min(60, (nxt - now()).total_seconds())))
+            if any(w <= now() for w in soon):
+                break
+        git("pull", "-q", "--rebase", "origin", BRANCH, check=False)  # pick up skips
     posted = failed = 0
     for path in items:
         item = json.loads(path.read_text())

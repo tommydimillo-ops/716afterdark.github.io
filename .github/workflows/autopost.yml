@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "*/10 * * * *"      # every 10 min (GitHub may delay a few minutes)
     - cron: "17 8 * * 0"        # Sunday maintenance: squash the queue branch
+  push:
+    branches: [main]
+    paths: ["autopost/tick.txt"]
   workflow_dispatch:
     inputs:
       mode:
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
