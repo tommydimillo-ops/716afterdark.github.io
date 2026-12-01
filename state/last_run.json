@@ -1,8 +1,10 @@
 {
- "at": "2026-12-01T01:27:27.158996+00:00",
- "posted": 0,
+ "at": "2026-12-01T15:58:00.655854+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[01:27:27] Logged in as @716afterdark (17841434504160209), token from stored"
+  "[15:57:22] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[15:57:23] Posting 2026-12-01-old-bars-secrets-reel (reel)",
+  "[15:57:58]   posted https://www.instagram.com/reel/DgaWpYKpzi0/"
  ]
 }
