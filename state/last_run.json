@@ -1,8 +1,12 @@
 {
- "at": "2026-12-02T15:05:46.560051+00:00",
- "posted": 0,
+ "at": "2026-12-02T17:01:23.050375+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[15:05:46] Logged in as @716afterdark (17841434504160209), token from stored"
+  "[16:11:00] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[16:11:00] Waiting until 2026-12-02T12:00:00-05:00 for 1 upcoming item(s)",
+  "[17:00:01] Posting 2026-12-02-holiday-crawl-personas (reel)",
+  "[17:00:34]   resumable upload failed (video upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}); trying public URL",
+  "[17:01:21]   posted https://www.instagram.com/reel/DgdCq8aAc0K/"
  ]
 }
