@@ -1,8 +1,10 @@
 {
- "at": "2026-12-04T18:08:44.120207+00:00",
- "posted": 0,
+ "at": "2026-12-04T21:10:17.634950+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[18:08:44] Logged in as @716afterdark (17841434504160209), token from stored"
+  "[21:09:53] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[21:09:55] Posting 2026-12-04-night-out-bingo (post)",
+  "[21:10:15]   posted https://www.instagram.com/p/DgioyxVks7x/"
  ]
 }
