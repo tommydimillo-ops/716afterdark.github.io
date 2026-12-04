@@ -1,11 +1,8 @@
 {
- "at": "2026-12-04T01:30:12.812863+00:00",
- "posted": 1,
+ "at": "2026-12-04T09:12:56.059641+00:00",
+ "posted": 0,
  "failed": 0,
  "log": [
-  "[01:16:30] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[01:16:31] Waiting until 2026-12-03T20:30:00-05:00 for 1 upcoming item(s)",
-  "[01:30:01] Posting 2026-12-03-flats-or-drums-story (story)",
-  "[01:30:11]   posted https://www.instagram.com/stories/716afterdark/4044380961509103427"
+  "[09:12:55] Logged in as @716afterdark (17841434504160209), token from stored"
  ]
 }
