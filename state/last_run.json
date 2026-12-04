@@ -1,8 +1,11 @@
 {
- "at": "2026-12-04T09:12:56.059641+00:00",
- "posted": 0,
+ "at": "2026-12-04T17:00:44.872532+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[09:12:55] Logged in as @716afterdark (17841434504160209), token from stored"
+  "[16:10:37] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[16:10:37] Waiting until 2026-12-04T12:00:00-05:00 for 1 upcoming item(s)",
+  "[17:00:01] Posting 2026-12-04-group-chat-pov (reel)",
+  "[17:00:43]   posted https://www.instagram.com/reel/DgiMNC5A5zf/"
  ]
 }
