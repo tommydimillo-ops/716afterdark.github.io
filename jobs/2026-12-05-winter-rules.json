@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Rules! Going out in a Buffalo winter."
+  ],
+  [
+   "r1",
+   "Rule one. The coat comes with you. Coat check is a lifestyle."
+  ],
+  [
+   "r2",
+   "Rule two. Lake effect doesn't care about your plans. Check the forecast first."
+  ],
+  [
+   "r3",
+   "Rule three. Boots on, cute shoes in the bag."
+  ],
+  [
+   "r4",
+   "Rule four. Book your Uber before last call. Waiting outside at 2 AM in December? Never again."
+  ],
+  [
+   "cta",
+   "Send this to the friend who wears sneakers in the snow. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "WINTER RULES",
+  "r1": "RULE #1",
+  "r2": "RULE #2",
+  "r3": "RULE #3",
+  "r4": "RULE #4",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-05-winter-rules",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

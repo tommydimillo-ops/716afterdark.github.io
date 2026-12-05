@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Listen! Things only Buffalo people say on a night out."
+  ],
+  [
+   "s1",
+   "Let's hit Chippewa. Two hours later? Still on Chippewa."
+  ],
+  [
+   "s2",
+   "It's only twenty degrees. We'll walk."
+  ],
+  [
+   "s3",
+   "Pop, not soda. Wings, not Buffalo wings."
+  ],
+  [
+   "s4",
+   "And, one more, then we're going home. Said at midnight. Every single time."
+  ],
+  [
+   "cta",
+   "Which one have you said? Comment below. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "ONLY IN BUFFALO",
+  "s1": "CHIPPEWA",
+  "s2": "TWENTY DEGREES",
+  "s3": "POP, NOT SODA",
+  "s4": "ONE MORE",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-05-only-in-buffalo",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

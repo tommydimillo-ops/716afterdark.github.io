@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Okay! Which one are you at a Bills watch party?"
+  ],
+  [
+   "t1",
+   "The stat guy. Knows every number. Says them all out loud."
+  ],
+  [
+   "t2",
+   "The superstitious one. Same seat, same jersey, unwashed since September."
+  ],
+  [
+   "t3",
+   "The table jumper. We all know one. Please don't."
+  ],
+  [
+   "t4",
+   "And the wing captain. Orders a hundred wings, and somehow they're gone by halftime."
+  ],
+  [
+   "cta",
+   "Tag your watch party crew. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "WHO ARE YOU?",
+  "t1": "THE STAT GUY",
+  "t2": "THE SUPERSTITIOUS ONE",
+  "t3": "THE TABLE JUMPER",
+  "t4": "THE WING CAPTAIN",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-05-bills-watch-party",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
