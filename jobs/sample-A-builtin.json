@@ -1,0 +1,31 @@
+{
+ "id": "sample-A-builtin",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ },
+ "lines": [
+  [
+   "hook",
+   "Okay Buffalo! Big weekend. Let's go."
+  ],
+  [
+   "s1",
+   "Friday night. Wings, a DJ, and your whole crew on Chippewa."
+  ],
+  [
+   "s2",
+   "Saturday? Charge your phone, eat a real dinner, and do not drive home."
+  ],
+  [
+   "cta",
+   "I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "BIG WEEKEND",
+  "s1": "FRIDAY",
+  "s2": "SATURDAY",
+  "cta": "716 AFTER DARK"
+ }
+}
