@@ -39,7 +39,25 @@ def trim(x, sr, thr=0.01, pad=0.04):
     return x[a:b]
 
 
+SPOKEN_FIXES = [  # display text stays the same; this is only what Chip says
+    (r"@716afterdark", "seven, one, six After Dark"),
+    (r"\b716\b", "seven, one, six"),
+    (r"\bWNY\b", "Western New York"),
+    (r"\bBUF\b", "Buffalo"),
+]
+
+
+def spoken(text):
+    for rx, rep in SPOKEN_FIXES:
+        text = re.sub(rx, rep, text, flags=re.I)
+    return text
+
+
+DEFAULT_VOICE = {"exaggeration": 0.6, "cfg": 0.4}  # Tommy's pick (Dec 2026): voice A = Chatterbox built-in voice
+
+
 def say(text, v):
+    text = spoken(text)
     m = model()
     kw = {"exaggeration": float(v.get("exaggeration", 0.6)), "cfg_weight": float(v.get("cfg", 0.4))}
     if v.get("temperature"):
@@ -58,7 +76,7 @@ def run_job(path):
     if os.path.exists(os.path.join(out, "voice.wav")):
         return
     os.makedirs(out, exist_ok=True)
-    v = job.get("voice", {})
+    v = job.get("voice") or dict(DEFAULT_VOICE)
     random.seed(7)
     sr = 24000
     lead = float(job.get("lead", 0.05))
