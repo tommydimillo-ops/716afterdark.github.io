@@ -1,0 +1,93 @@
+{
+ "sr": 24000,
+ "duration": 15.834375,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay Buffalo! Big weekend. Let's go.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay Buffalo!",
+     "start": 0.05,
+     "end": 0.8262083333333333
+    },
+    {
+     "text": "Big weekend.",
+     "start": 1.2620375621820585,
+     "end": 2.0889958955153918
+    },
+    {
+     "text": "Let's go.",
+     "start": 2.4805817752292456,
+     "end": 3.0540817752292457
+    }
+   ],
+   "end": 3.0540817752292457
+  },
+  {
+   "key": "s1",
+   "text": "Friday night. Wings, a DJ, and your whole crew on Chippewa.",
+   "start": 3.436137834813898,
+   "sentences": [
+    {
+     "text": "Friday night.",
+     "start": 3.436137834813898,
+     "end": 4.127804501480565
+    },
+    {
+     "text": "Wings, a DJ, and your whole crew on Chippewa.",
+     "start": 4.553506444839869,
+     "end": 7.2283814448398696
+    }
+   ],
+   "end": 7.2283814448398696
+  },
+  {
+   "key": "s2",
+   "text": "Saturday? Charge your phone, eat a real dinner, and do not drive home.",
+   "start": 7.614288368362803,
+   "sentences": [
+    {
+     "text": "Saturday?",
+     "start": 7.614288368362803,
+     "end": 8.462663368362803
+    },
+    {
+     "text": "Charge your phone, eat a real dinner, and do not drive home.",
+     "start": 8.869286408835071,
+     "end": 11.519161408835071
+    }
+   ],
+   "end": 11.519161408835071
+  },
+  {
+   "key": "cta",
+   "text": "I'm Chip. This is 716 After Dark.",
+   "start": 11.973576550139091,
+   "sentences": [
+    {
+     "text": "I'm Chip.",
+     "start": 11.973576550139091,
+     "end": 12.574451550139091
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 12.951627404605944,
+     "end": 14.849377404605944
+    }
+   ],
+   "end": 14.849377404605944
+  }
+ ],
+ "pills": {
+  "hook": "BIG WEEKEND",
+  "s1": "FRIDAY",
+  "s2": "SATURDAY",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

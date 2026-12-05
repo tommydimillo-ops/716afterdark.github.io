@@ -1,0 +1,94 @@
+{
+ "sr": 24000,
+ "duration": 20.233416666666667,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay Buffalo! Big weekend. Let's go.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay Buffalo!",
+     "start": 0.05,
+     "end": 1.1038333333333334
+    },
+    {
+     "text": "Big weekend.",
+     "start": 1.4897399545199865,
+     "end": 2.5830316211866533
+    },
+    {
+     "text": "Let's go.",
+     "start": 2.9550995551006136,
+     "end": 3.6320162217672802
+    }
+   ],
+   "end": 3.6320162217672802
+  },
+  {
+   "key": "s1",
+   "text": "Friday night. Wings, a DJ, and your whole crew on Chippewa.",
+   "start": 4.064694717502628,
+   "sentences": [
+    {
+     "text": "Friday night.",
+     "start": 4.064694717502628,
+     "end": 6.0243613841692945
+    },
+    {
+     "text": "Wings, a DJ, and your whole crew on Chippewa.",
+     "start": 6.390156287102698,
+     "end": 9.834656287102698
+    }
+   ],
+   "end": 9.834656287102698
+  },
+  {
+   "key": "s2",
+   "text": "Saturday? Charge your phone, eat a real dinner, and do not drive home.",
+   "start": 10.25767037546446,
+   "sentences": [
+    {
+     "text": "Saturday?",
+     "start": 10.25767037546446,
+     "end": 11.058337042131127
+    },
+    {
+     "text": "Charge your phone, eat a real dinner, and do not drive home.",
+     "start": 11.447592155484134,
+     "end": 15.120175488817468
+    }
+   ],
+   "end": 15.120175488817468
+  },
+  {
+   "key": "cta",
+   "text": "I'm Chip. This is 716 After Dark.",
+   "start": 15.503047398498543,
+   "sentences": [
+    {
+     "text": "I'm Chip.",
+     "start": 15.503047398498543,
+     "end": 16.147922398498544
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 16.548517257153698,
+     "end": 19.252433923820366
+    }
+   ],
+   "end": 19.252433923820366
+  }
+ ],
+ "pills": {
+  "hook": "BIG WEEKEND",
+  "s1": "FRIDAY",
+  "s2": "SATURDAY",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "ref": "refs/chip_ref_deep.wav",
+  "exaggeration": 0.95,
+  "cfg": 0.3
+ }
+}

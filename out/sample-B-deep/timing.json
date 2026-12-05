@@ -1,0 +1,94 @@
+{
+ "sr": 24000,
+ "duration": 18.399208333333334,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay Buffalo! Big weekend. Let's go.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay Buffalo!",
+     "start": 0.05,
+     "end": 1.006875
+    },
+    {
+     "text": "Big weekend.",
+     "start": 1.392781621186653,
+     "end": 2.452406621186653
+    },
+    {
+     "text": "Let's go.",
+     "start": 2.8244745551006134,
+     "end": 3.5582245551006135
+    }
+   ],
+   "end": 3.5582245551006135
+  },
+  {
+   "key": "s1",
+   "text": "Friday night. Wings, a DJ, and your whole crew on Chippewa.",
+   "start": 3.990903050835961,
+   "sentences": [
+    {
+     "text": "Friday night.",
+     "start": 3.990903050835961,
+     "end": 4.935569717502628
+    },
+    {
+     "text": "Wings, a DJ, and your whole crew on Chippewa.",
+     "start": 5.301364620436032,
+     "end": 8.794947953769366
+    }
+   ],
+   "end": 8.794947953769366
+  },
+  {
+   "key": "s2",
+   "text": "Saturday? Charge your phone, eat a real dinner, and do not drive home.",
+   "start": 9.217962042131129,
+   "sentences": [
+    {
+     "text": "Saturday?",
+     "start": 9.217962042131129,
+     "end": 9.942170375464462
+    },
+    {
+     "text": "Charge your phone, eat a real dinner, and do not drive home.",
+     "start": 10.33142548881747,
+     "end": 13.643425488817469
+    }
+   ],
+   "end": 13.643425488817469
+  },
+  {
+   "key": "cta",
+   "text": "I'm Chip. This is 716 After Dark.",
+   "start": 14.026297398498544,
+   "sentences": [
+    {
+     "text": "I'm Chip.",
+     "start": 14.026297398498544,
+     "end": 14.639630731831877
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 15.040225590487031,
+     "end": 17.418225590487033
+    }
+   ],
+   "end": 17.418225590487033
+  }
+ ],
+ "pills": {
+  "hook": "BIG WEEKEND",
+  "s1": "FRIDAY",
+  "s2": "SATURDAY",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "ref": "refs/chip_ref_deep.wav",
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
