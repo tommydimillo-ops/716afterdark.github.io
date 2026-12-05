@@ -1,0 +1,151 @@
+{
+ "sr": 24000,
+ "duration": 29.141083333333334,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Rules! Going out in a Buffalo winter.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Rules!",
+     "start": 0.05,
+     "end": 0.6306666666666667
+    },
+    {
+     "text": "Going out in a Buffalo winter.",
+     "start": 1.0165732878533198,
+     "end": 2.4763649545199864
+    }
+   ],
+   "end": 2.4763649545199864
+  },
+  {
+   "key": "r1",
+   "text": "Rule one. The coat comes with you. Coat check is a lifestyle.",
+   "start": 2.8670362851296445,
+   "sentences": [
+    {
+     "text": "Rule one.",
+     "start": 2.8670362851296445,
+     "end": 4.292369618462978
+    },
+    {
+     "text": "The coat comes with you.",
+     "start": 4.704444376306166,
+     "end": 5.745111042972833
+    },
+    {
+     "text": "Coat check is a lifestyle.",
+     "start": 5.964587984732875,
+     "end": 7.176504651399542
+    }
+   ],
+   "end": 7.176504651399542
+  },
+  {
+   "key": "r2",
+   "text": "Rule two. Lake effect doesn't care about your plans. Check the forecast first.",
+   "start": 7.5995187397613035,
+   "sentences": [
+    {
+     "text": "Rule two.",
+     "start": 7.5995187397613035,
+     "end": 8.167102073094636
+    },
+    {
+     "text": "Lake effect doesn't care about your plans.",
+     "start": 8.556357186447643,
+     "end": 10.33002385311431
+    },
+    {
+     "text": "Check the forecast first.",
+     "start": 10.548807801503497,
+     "end": 11.884182801503496
+    }
+   ],
+   "end": 11.884182801503496
+  },
+  {
+   "key": "r3",
+   "text": "Rule three. Boots on, cute shoes in the bag.",
+   "start": 12.304807403091408,
+   "sentences": [
+    {
+     "text": "Rule three.",
+     "start": 12.304807403091408,
+     "end": 12.93026573642474
+    },
+    {
+     "text": "Boots on, cute shoes in the bag.",
+     "start": 13.2932653891001,
+     "end": 15.0502653891001
+    }
+   ],
+   "end": 15.0502653891001
+  },
+  {
+   "key": "r4",
+   "text": "Rule four. Book your Uber before last call. Waiting outside at 2 AM in December? Never again.",
+   "start": 15.46469162652774,
+   "sentences": [
+    {
+     "text": "Rule four.",
+     "start": 15.46469162652774,
+     "end": 16.138399959861072
+    },
+    {
+     "text": "Book your Uber before last call.",
+     "start": 16.50398839374704,
+     "end": 18.113405060413708
+    },
+    {
+     "text": "Waiting outside at 2 AM in December?",
+     "start": 18.333759285054214,
+     "end": 20.118759285054214
+    },
+    {
+     "text": "Never again.",
+     "start": 20.453626589915906,
+     "end": 21.477001589915908
+    }
+   ],
+   "end": 21.477001589915908
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend who wears sneakers in the snow. I'm Chip. This is 716 After Dark.",
+   "start": 21.924457168388358,
+   "sentences": [
+    {
+     "text": "Send this to the friend who wears sneakers in the snow.",
+     "start": 21.924457168388358,
+     "end": 24.38741550172169
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 24.609357995856875,
+     "end": 25.250357995856874
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 25.628217113025435,
+     "end": 28.11080044635877
+    }
+   ],
+   "end": 28.11080044635877
+  }
+ ],
+ "pills": {
+  "hook": "WINTER RULES",
+  "r1": "RULE #1",
+  "r2": "RULE #2",
+  "r3": "RULE #3",
+  "r4": "RULE #4",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

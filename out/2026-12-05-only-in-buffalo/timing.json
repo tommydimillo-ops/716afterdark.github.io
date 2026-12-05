@@ -1,0 +1,146 @@
+{
+ "sr": 24000,
+ "duration": 25.924,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! Things only Buffalo people say on a night out.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.6744166666666667
+    },
+    {
+     "text": "Things only Buffalo people say on a night out.",
+     "start": 1.0603232878533198,
+     "end": 3.267281621186653
+    }
+   ],
+   "end": 3.267281621186653
+  },
+  {
+   "key": "s1",
+   "text": "Let's hit Chippewa. Two hours later? Still on Chippewa.",
+   "start": 3.657952951796311,
+   "sentences": [
+    {
+     "text": "Let's hit Chippewa.",
+     "start": 3.657952951796311,
+     "end": 4.661911285129644
+    },
+    {
+     "text": "Two hours later?",
+     "start": 5.073986042972833,
+     "end": 6.082486042972833
+    },
+    {
+     "text": "Still on Chippewa.",
+     "start": 6.4482809459062365,
+     "end": 7.448197612572903
+    }
+   ],
+   "end": 7.448197612572903
+  },
+  {
+   "key": "s2",
+   "text": "It's only twenty degrees. We'll walk.",
+   "start": 7.871211700934665,
+   "sentences": [
+    {
+     "text": "It's only twenty degrees.",
+     "start": 7.871211700934665,
+     "end": 9.162961700934664
+    },
+    {
+     "text": "We'll walk.",
+     "start": 9.396514768946469,
+     "end": 10.045264768946469
+    }
+   ],
+   "end": 10.045264768946469
+  },
+  {
+   "key": "s3",
+   "text": "Pop, not soda. Wings, not Buffalo wings.",
+   "start": 10.428136678627544,
+   "sentences": [
+    {
+     "text": "Pop, not soda.",
+     "start": 10.428136678627544,
+     "end": 11.362136678627543
+    },
+    {
+     "text": "Wings, not Buffalo wings.",
+     "start": 11.762731537282697,
+     "end": 13.343856537282697
+    }
+   ],
+   "end": 13.343856537282697
+  },
+  {
+   "key": "s4",
+   "text": "And, one more, then we're going home. Said at midnight. Every single time.",
+   "start": 13.725006172591824,
+   "sentences": [
+    {
+     "text": "And, one more, then we're going home.",
+     "start": 13.725006172591824,
+     "end": 15.92529783925849
+    },
+    {
+     "text": "Said at midnight.",
+     "start": 16.162112832074286,
+     "end": 16.98615449874095
+    },
+    {
+     "text": "Every single time.",
+     "start": 17.35174293262692,
+     "end": 18.427701265960252
+    }
+   ],
+   "end": 18.427701265960252
+  },
+  {
+   "key": "cta",
+   "text": "Which one have you said? Comment below. I'm Chip. This is 716 After Dark.",
+   "start": 18.813321159081138,
+   "sentences": [
+    {
+     "text": "Which one have you said?",
+     "start": 18.813321159081138,
+     "end": 19.652404492414473
+    },
+    {
+     "text": "Comment below.",
+     "start": 19.987271797276165,
+     "end": 20.699896797276164
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 21.12604496724993,
+     "end": 21.749419967249928
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 22.1193241241419,
+     "end": 24.927574124141902
+    }
+   ],
+   "end": 24.927574124141902
+  }
+ ],
+ "pills": {
+  "hook": "ONLY IN BUFFALO",
+  "s1": "CHIPPEWA",
+  "s2": "TWENTY DEGREES",
+  "s3": "POP, NOT SODA",
+  "s4": "ONE MORE",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "sr": 24000,
+ "duration": 26.547166666666666,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Which one are you at a Bills watch party?",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.531875
+    },
+    {
+     "text": "Which one are you at a Bills watch party?",
+     "start": 0.9677042288487251,
+     "end": 2.746329228848725
+    }
+   ],
+   "end": 2.746329228848725
+  },
+  {
+   "key": "t1",
+   "text": "The stat guy. Knows every number. Says them all out loud.",
+   "start": 3.157494402548272,
+   "sentences": [
+    {
+     "text": "The stat guy.",
+     "start": 3.157494402548272,
+     "end": 3.836994402548272
+    },
+    {
+     "text": "Knows every number.",
+     "start": 4.200857316438417,
+     "end": 5.22231564977175
+    },
+    {
+     "text": "Says them all out loud.",
+     "start": 5.648017593131055,
+     "end": 6.8038509264643885
+    }
+   ],
+   "end": 6.8038509264643885
+  },
+  {
+   "key": "t2",
+   "text": "The superstitious one. Same seat, same jersey, unwashed since September.",
+   "start": 7.189757849987322,
+   "sentences": [
+    {
+     "text": "The superstitious one.",
+     "start": 7.189757849987322,
+     "end": 8.38938284998732
+    },
+    {
+     "text": "Same seat, same jersey, unwashed since September.",
+     "start": 8.79600589045959,
+     "end": 11.531089223792923
+    }
+   ],
+   "end": 11.531089223792923
+  },
+  {
+   "key": "t3",
+   "text": "The table jumper. We all know one. Please don't.",
+   "start": 11.985504365096944,
+   "sentences": [
+    {
+     "text": "The table jumper.",
+     "start": 11.985504365096944,
+     "end": 12.85654603176361
+    },
+    {
+     "text": "We all know one.",
+     "start": 13.233721886230462,
+     "end": 14.459721886230462
+    },
+    {
+     "text": "Please don't.",
+     "start": 14.679847353447542,
+     "end": 15.159597353447541
+    }
+   ],
+   "end": 15.159597353447541
+  },
+  {
+   "key": "t4",
+   "text": "And the wing captain. Orders a hundred wings, and somehow they're gone by halftime.",
+   "start": 15.572723814162686,
+   "sentences": [
+    {
+     "text": "And the wing captain.",
+     "start": 15.572723814162686,
+     "end": 16.468223814162684
+    },
+    {
+     "text": "Orders a hundred wings, and somehow they're gone by halftime.",
+     "start": 16.695775638168783,
+     "end": 19.440525638168783
+    }
+   ],
+   "end": 19.440525638168783
+  },
+  {
+   "key": "cta",
+   "text": "Tag your watch party crew. I'm Chip. This is 716 After Dark.",
+   "start": 19.86481360748726,
+   "sentences": [
+    {
+     "text": "Tag your watch party crew.",
+     "start": 19.86481360748726,
+     "end": 21.05068860748726
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 21.269525911779052,
+     "end": 21.939275911779053
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 22.344512207314498,
+     "end": 25.489928873981164
+    }
+   ],
+   "end": 25.489928873981164
+  }
+ ],
+ "pills": {
+  "hook": "WHO ARE YOU?",
+  "t1": "THE STAT GUY",
+  "t2": "THE SUPERSTITIOUS ONE",
+  "t3": "THE TABLE JUMPER",
+  "t4": "THE WING CAPTAIN",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
