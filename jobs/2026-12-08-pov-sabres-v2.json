@@ -1,0 +1,10 @@
+{"id":"2026-12-08-pov-sabres-v2","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Okay! P O V. It's Sabres night in December."],
+  ["t1","Five o'clock. It's dark, it's snowing sideways, and you don't care."],
+  ["t2","Six o'clock. Pregame downtown. Somebody orders wings."],
+  ["t3","Seven o'clock. Puck drops at KeyBank Center."],
+  ["t4","The real one? Sabres host Edmonton this Thursday at seven. Uber home after."],
+  ["cta","Tag who's coming with you. I'm Chip. This is 716 After Dark."]
+ ],
+ "pills":{"hook":"POV: SABRES NIGHT","t1":"5 PM","t2":"6 PM · PREGAME","t3":"7 PM · PUCK DROP","t4":"THU 12/10 · 7 PM","cta":"716 AFTER DARK"}}

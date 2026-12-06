@@ -1,0 +1,10 @@
+{"id":"2026-12-06-bills-gameday-v2","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Buffalo! It's Bills game day."],
+  ["t1","Bills at New England. Four twenty-five kickoff, on CBS."],
+  ["t2","That's a full Sunday. Brunch first. Wings second."],
+  ["t3","Then grab your spot early. The bars fill up on game day."],
+  ["t4","Drinking? Uber home. No exceptions."],
+  ["cta","Where you watching? Drop your spot. I'm Chip. This is 716 After Dark."]
+ ],
+ "pills":{"hook":"BILLS GAME DAY","t1":"4:25 PM · CBS","t2":"BRUNCH · WINGS","t3":"GET THERE EARLY","t4":"UBER · HOME","cta":"716 AFTER DARK"}}
