@@ -1,0 +1,10 @@
+{"id":"2026-12-12-bills-snf-game-plan","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Listen! The Bills play Sunday night. So here's your weekend game plan."],
+  ["sat","Saturday. Hit the Holiday Market at Front Park. It's free, eleven to eight."],
+  ["satnight","Saturday night. Sabres and Ducks downtown. Or Poinsettias After Dark at the Botanical Gardens, five to nine."],
+  ["sun","Sunday. Rest up. Kickoff is eight twenty, on NBC."],
+  ["ride","It's a late one, and Monday's a work day. Plan your ride home before kickoff."],
+  ["cta","Save this. Send it to the group chat. I'm Chip. This is 716 After Dark."]
+ ],
+ "pills":{"hook":"SUNDAY NIGHT BILLS","sat":"SAT · FRONT PARK","satnight":"SAT NIGHT · DOWNTOWN","sun":"SUN · 8:20 PM · NBC","ride":"PLAN THE RIDE","cta":"716 AFTER DARK"}}
