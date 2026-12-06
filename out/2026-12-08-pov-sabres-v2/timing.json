@@ -1,0 +1,146 @@
+{
+ "sr": 24000,
+ "duration": 27.182833333333335,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! P O V. It's Sabres night in December.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.6115
+    },
+    {
+     "text": "P O V.",
+     "start": 0.997406621186653,
+     "end": 1.6531982878533196
+    },
+    {
+     "text": "It's Sabres night in December.",
+     "start": 2.02526622176728,
+     "end": 3.4737245551006133
+    }
+   ],
+   "end": 3.4737245551006133
+  },
+  {
+   "key": "t1",
+   "text": "Five o'clock. It's dark, it's snowing sideways, and you don't care.",
+   "start": 3.906403050835961,
+   "sentences": [
+    {
+     "text": "Five o'clock.",
+     "start": 3.906403050835961,
+     "end": 4.675069717502628
+    },
+    {
+     "text": "It's dark, it's snowing sideways, and you don't care.",
+     "start": 5.0408646204360315,
+     "end": 7.333864620436032
+    }
+   ],
+   "end": 7.333864620436032
+  },
+  {
+   "key": "t2",
+   "text": "Six o'clock. Pregame downtown. Somebody orders wings.",
+   "start": 7.756878708797793,
+   "sentences": [
+    {
+     "text": "Six o'clock.",
+     "start": 7.756878708797793,
+     "end": 8.621878708797793
+    },
+    {
+     "text": "Pregame downtown.",
+     "start": 9.0111338221508,
+     "end": 10.187467155484134
+    },
+    {
+     "text": "Somebody orders wings.",
+     "start": 10.55210706946611,
+     "end": 11.833273736132778
+    }
+   ],
+   "end": 11.833273736132778
+  },
+  {
+   "key": "t3",
+   "text": "Seven o'clock. Puck drops at KeyBank Center.",
+   "start": 12.25389833772069,
+   "sentences": [
+    {
+     "text": "Seven o'clock.",
+     "start": 12.25389833772069,
+     "end": 13.051231671054023
+    },
+    {
+     "text": "Puck drops at KeyBank Center.",
+     "start": 13.414231323729382,
+     "end": 14.899939657062715
+    }
+   ],
+   "end": 14.899939657062715
+  },
+  {
+   "key": "t4",
+   "text": "The real one? Sabres host Edmonton this Thursday at seven. Uber home after.",
+   "start": 15.314365894490356,
+   "sentences": [
+    {
+     "text": "The real one?",
+     "start": 15.314365894490356,
+     "end": 16.16494922782369
+    },
+    {
+     "text": "Sabres host Edmonton this Thursday at seven.",
+     "start": 16.53053766170966,
+     "end": 19.42428766170966
+    },
+    {
+     "text": "Uber home after.",
+     "start": 19.644641886350165,
+     "end": 20.534725219683498
+    }
+   ],
+   "end": 20.534725219683498
+  },
+  {
+   "key": "cta",
+   "text": "Tag who's coming with you. I'm Chip. This is 716 After Dark.",
+   "start": 20.94838483157147,
+   "sentences": [
+    {
+     "text": "Tag who's coming with you.",
+     "start": 20.94838483157147,
+     "end": 22.133218164904804
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 22.38890706688906,
+     "end": 23.02640706688906
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 23.396311223781034,
+     "end": 26.18639455711437
+    }
+   ],
+   "end": 26.18639455711437
+  }
+ ],
+ "pills": {
+  "hook": "POV: SABRES NIGHT",
+  "t1": "5 PM",
+  "t2": "6 PM \u00b7 PREGAME",
+  "t3": "7 PM \u00b7 PUCK DROP",
+  "t4": "THU 12/10 \u00b7 7 PM",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

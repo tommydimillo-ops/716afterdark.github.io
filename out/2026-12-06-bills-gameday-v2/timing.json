@@ -1,0 +1,146 @@
+{
+ "sr": 24000,
+ "duration": 24.48575,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Buffalo! It's Bills game day.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Buffalo!",
+     "start": 0.05,
+     "end": 0.632375
+    },
+    {
+     "text": "It's Bills game day.",
+     "start": 1.068204228848725,
+     "end": 2.285704228848725
+    }
+   ],
+   "end": 2.285704228848725
+  },
+  {
+   "key": "t1",
+   "text": "Bills at New England. Four twenty-five kickoff, on CBS.",
+   "start": 2.6968694025482716,
+   "sentences": [
+    {
+     "text": "Bills at New England.",
+     "start": 2.6968694025482716,
+     "end": 3.7593694025482716
+    },
+    {
+     "text": "Four twenty-five kickoff, on CBS.",
+     "start": 3.9776871508823586,
+     "end": 6.271103817549026
+    }
+   ],
+   "end": 6.271103817549026
+  },
+  {
+   "key": "t2",
+   "text": "That's a full Sunday. Brunch first. Wings second.",
+   "start": 6.7180908580762955,
+   "sentences": [
+    {
+     "text": "That's a full Sunday.",
+     "start": 6.7180908580762955,
+     "end": 7.751340858076295
+    },
+    {
+     "text": "Brunch first.",
+     "start": 7.9718591000894,
+     "end": 8.6511091000894
+    },
+    {
+     "text": "Wings second.",
+     "start": 9.057732140561669,
+     "end": 9.862357140561668
+    }
+   ],
+   "end": 9.862357140561668
+  },
+  {
+   "key": "t3",
+   "text": "Then grab your spot early. The bars fill up on game day.",
+   "start": 10.316772281865688,
+   "sentences": [
+    {
+     "text": "Then grab your spot early.",
+     "start": 10.316772281865688,
+     "end": 11.637938948532355
+    },
+    {
+     "text": "The bars fill up on game day.",
+     "start": 11.864244461212467,
+     "end": 13.1780777945458
+    }
+   ],
+   "end": 13.1780777945458
+  },
+  {
+   "key": "t4",
+   "text": "Drinking? Uber home. No exceptions.",
+   "start": 13.56329736217569,
+   "sentences": [
+    {
+     "text": "Drinking?",
+     "start": 13.56329736217569,
+     "end": 14.311922362175691
+    },
+    {
+     "text": "Uber home.",
+     "start": 14.705376134285352,
+     "end": 15.250626134285351
+    },
+    {
+     "text": "No exceptions.",
+     "start": 15.629879174295514,
+     "end": 16.89054584096218
+    }
+   ],
+   "end": 16.89054584096218
+  },
+  {
+   "key": "cta",
+   "text": "Where you watching? Drop your spot. I'm Chip. This is 716 After Dark.",
+   "start": 17.314833810280657,
+   "sentences": [
+    {
+     "text": "Where you watching?",
+     "start": 17.314833810280657,
+     "end": 18.16041714361399
+    },
+    {
+     "text": "Drop your spot.",
+     "start": 18.52514598410031,
+     "end": 19.25652098410031
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 19.661757279635754,
+     "end": 20.22442394630242
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 20.66021992235902,
+     "end": 23.455178255692353
+    }
+   ],
+   "end": 23.455178255692353
+  }
+ ],
+ "pills": {
+  "hook": "BILLS GAME DAY",
+  "t1": "4:25 PM \u00b7 CBS",
+  "t2": "BRUNCH \u00b7 WINGS",
+  "t3": "GET THERE EARLY",
+  "t4": "UBER \u00b7 HOME",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
