@@ -1,9 +1,13 @@
 {
- "at": "2026-12-06T06:32:53.341048+00:00",
- "posted": 0,
+ "at": "2026-12-06T16:31:17.579399+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[06:32:52] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[06:32:52] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself"
+  "[15:57:08] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[15:57:08] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[15:57:08] Waiting until 2026-12-06T11:30:00-05:00 for 1 upcoming item(s)",
+  "[16:30:01] Posting 2026-12-06-bills-gameday-reel (reel)",
+  "[16:30:35]   resumable upload failed (video upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}); trying public URL",
+  "[16:31:15]   posted https://www.instagram.com/reel/DgnSbDfBQxj/"
  ]
 }
