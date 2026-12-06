@@ -1,0 +1,166 @@
+{
+ "sr": 24000,
+ "duration": 34.92908333333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Broke! But it's December in Buffalo and you still want to go out? I got you.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Broke!",
+     "start": 0.05,
+     "end": 0.6255000000000001
+    },
+    {
+     "text": "But it's December in Buffalo and you still want to go out?",
+     "start": 1.061329228848725,
+     "end": 3.368829228848725
+    },
+    {
+     "text": "I got you.",
+     "start": 3.701677226605501,
+     "end": 4.259968893272168
+    }
+   ],
+   "end": 4.259968893272168
+  },
+  {
+   "key": "h1",
+   "text": "Hack one. The Holiday Market at Front Park. It's free. Open four to eight on weeknights.",
+   "start": 4.64202495285682,
+   "sentences": [
+    {
+     "text": "Hack one.",
+     "start": 4.64202495285682,
+     "end": 5.7802749528568205
+    },
+    {
+     "text": "The Holiday Market at Front Park.",
+     "start": 6.205976896216125,
+     "end": 7.781351896216125
+    },
+    {
+     "text": "It's free.",
+     "start": 8.00187013822923,
+     "end": 8.61312013822923
+    },
+    {
+     "text": "Open four to eight on weeknights.",
+     "start": 9.019743178701498,
+     "end": 10.709159845368164
+    }
+   ],
+   "end": 10.709159845368164
+  },
+  {
+   "key": "h2",
+   "text": "Hack two. Ice at Canalside. Eight bucks to skate, six for rentals. Bring your own skates and keep the six.",
+   "start": 11.163574986672185,
+   "sentences": [
+    {
+     "text": "Hack two.",
+     "start": 11.163574986672185,
+     "end": 11.853283320005518
+    },
+    {
+     "text": "Ice at Canalside.",
+     "start": 12.23045917447237,
+     "end": 13.293917507805704
+    },
+    {
+     "text": "Eight bucks to skate, six for rentals.",
+     "start": 13.660793286500837,
+     "end": 15.61337661983417
+    },
+    {
+     "text": "Bring your own skates and keep the six.",
+     "start": 15.849448883099967,
+     "end": 17.773240549766633
+    }
+   ],
+   "end": 17.773240549766633
+  },
+  {
+   "key": "h3",
+   "text": "Hack three. Metro Rail is free at every above-ground station. Ride it downtown.",
+   "start": 18.171456241777303,
+   "sentences": [
+    {
+     "text": "Hack three.",
+     "start": 18.171456241777303,
+     "end": 18.840497908443968
+    },
+    {
+     "text": "Metro Rail is free at every above-ground station.",
+     "start": 19.244581688747278,
+     "end": 21.812790022080613
+    },
+    {
+     "text": "Ride it downtown.",
+     "start": 22.031627326372405,
+     "end": 22.89716899303907
+    }
+   ],
+   "end": 22.89716899303907
+  },
+  {
+   "key": "h4",
+   "text": "Hack four. Split one Uber home with the whole crew. Cheaper than a cab, and nobody drives.",
+   "start": 23.32266710335129,
+   "sentences": [
+    {
+     "text": "Hack four.",
+     "start": 23.32266710335129,
+     "end": 24.069125436684622
+    },
+    {
+     "text": "Split one Uber home with the whole crew.",
+     "start": 24.504921412741222,
+     "end": 26.363379746074557
+    },
+    {
+     "text": "Cheaper than a cab, and nobody drives.",
+     "start": 26.609649790029682,
+     "end": 28.71156645669635
+    }
+   ],
+   "end": 28.71156645669635
+  },
+  {
+   "key": "cta",
+   "text": "Send this to your broke friend. I'm Chip. This is 716 After Dark.",
+   "start": 29.138538196671025,
+   "sentences": [
+    {
+     "text": "Send this to your broke friend.",
+     "start": 29.138538196671025,
+     "end": 30.443288196671023
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 30.66225757499116,
+     "end": 31.072674241657825
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 31.479517555469055,
+     "end": 33.94730922213572
+    }
+   ],
+   "end": 33.94730922213572
+  }
+ ],
+ "pills": {
+  "hook": "BROKE BUT GOING OUT",
+  "h1": "FREE \u00b7 HOLIDAY MARKET",
+  "h2": "$8 \u00b7 ICE SKATING",
+  "h3": "FREE \u00b7 METRO RAIL",
+  "h4": "SPLIT \u00b7 THE UBER",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
