@@ -1,0 +1,156 @@
+{
+ "sr": 24000,
+ "duration": 31.986125,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! The Bills play Sunday night. So here's your weekend game plan.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.6755416666666667
+    },
+    {
+     "text": "The Bills play Sunday night.",
+     "start": 1.1113708955153918,
+     "end": 2.3971208955153918
+    },
+    {
+     "text": "So here's your weekend game plan.",
+     "start": 2.632072423343704,
+     "end": 4.269697423343704
+    }
+   ],
+   "end": 4.269697423343704
+  },
+  {
+   "key": "sat",
+   "text": "Saturday. Hit the Holiday Market at Front Park. It's free, eleven to eight.",
+   "start": 4.651753482928356,
+   "sentences": [
+    {
+     "text": "Saturday.",
+     "start": 4.651753482928356,
+     "end": 5.088503482928356
+    },
+    {
+     "text": "Hit the Holiday Market at Front Park.",
+     "start": 5.514205426287661,
+     "end": 7.272955426287661
+    },
+    {
+     "text": "It's free, eleven to eight.",
+     "start": 7.493473668300766,
+     "end": 9.032598668300766
+    }
+   ],
+   "end": 9.032598668300766
+  },
+  {
+   "key": "satnight",
+   "text": "Saturday night. Sabres and Ducks downtown. Or Poinsettias After Dark at the Botanical Gardens, five to nine.",
+   "start": 9.459552860796649,
+   "sentences": [
+    {
+     "text": "Saturday night.",
+     "start": 9.459552860796649,
+     "end": 10.255511194129982
+    },
+    {
+     "text": "Sabres and Ducks downtown.",
+     "start": 10.68828751918143,
+     "end": 11.987495852514762
+    },
+    {
+     "text": "Or Poinsettias After Dark at the Botanical Gardens, five to nine.",
+     "start": 12.213801365194874,
+     "end": 16.442759698528207
+    }
+   ],
+   "end": 16.442759698528207
+  },
+  {
+   "key": "sun",
+   "text": "Sunday. Rest up. Kickoff is eight twenty, on NBC.",
+   "start": 16.827979266158096,
+   "sentences": [
+    {
+     "text": "Sunday.",
+     "start": 16.827979266158096,
+     "end": 17.299395932824762
+    },
+    {
+     "text": "Rest up.",
+     "start": 17.692849704934424,
+     "end": 18.30489137160109
+    },
+    {
+     "text": "Kickoff is eight twenty, on NBC.",
+     "start": 18.684144411611253,
+     "end": 20.881019411611252
+    }
+   ],
+   "end": 20.881019411611252
+  },
+  {
+   "key": "ride",
+   "text": "It's a late one, and Monday's a work day. Plan your ride home before kickoff.",
+   "start": 21.30530738092973,
+   "sentences": [
+    {
+     "text": "It's a late one, and Monday's a work day.",
+     "start": 21.30530738092973,
+     "end": 22.95105738092973
+    },
+    {
+     "text": "Plan your ride home before kickoff.",
+     "start": 23.16989468522152,
+     "end": 24.839936351888188
+    }
+   ],
+   "end": 24.839936351888188
+  },
+  {
+   "key": "cta",
+   "text": "Save this. Send it to the group chat. I'm Chip. This is 716 After Dark.",
+   "start": 25.265434462200407,
+   "sentences": [
+    {
+     "text": "Save this.",
+     "start": 25.265434462200407,
+     "end": 26.07014279553374
+    },
+    {
+     "text": "Send it to the group chat.",
+     "start": 26.50593877159034,
+     "end": 27.54031377159034
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 27.786583815545466,
+     "end": 28.319000482212132
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 28.725640234568964,
+     "end": 31.003348567902297
+    }
+   ],
+   "end": 31.003348567902297
+  }
+ ],
+ "pills": {
+  "hook": "SUNDAY NIGHT BILLS",
+  "sat": "SAT \u00b7 FRONT PARK",
+  "satnight": "SAT NIGHT \u00b7 DOWNTOWN",
+  "sun": "SUN \u00b7 8:20 PM \u00b7 NBC",
+  "ride": "PLAN THE RIDE",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
