@@ -1,0 +1,10 @@
+{"id":"2026-12-09-december-budget","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Broke! But it's December in Buffalo and you still want to go out? I got you."],
+  ["h1","Hack one. The Holiday Market at Front Park. It's free. Open four to eight on weeknights."],
+  ["h2","Hack two. Ice at Canalside. Eight bucks to skate, six for rentals. Bring your own skates and keep the six."],
+  ["h3","Hack three. Metro Rail is free at every above-ground station. Ride it downtown."],
+  ["h4","Hack four. Split one Uber home with the whole crew. Cheaper than a cab, and nobody drives."],
+  ["cta","Send this to your broke friend. I'm Chip. This is 716 After Dark."]
+ ],
+ "pills":{"hook":"BROKE BUT GOING OUT","h1":"FREE · HOLIDAY MARKET","h2":"$8 · ICE SKATING","h3":"FREE · METRO RAIL","h4":"SPLIT · THE UBER","cta":"716 AFTER DARK"}}
