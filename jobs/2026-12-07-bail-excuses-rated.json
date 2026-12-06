@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Okay! I'm rating your excuses for bailing on the plans."
+  ],
+  [
+   "e1",
+   "It's snowing. Zero out of ten. It's Buffalo. It's always snowing."
+  ],
+  [
+   "e2",
+   "I can't find parking. Two out of ten. Split an Uber. Problem solved."
+  ],
+  [
+   "e3",
+   "The Bills game ran long. Ten out of ten. Totally valid. We understand."
+  ],
+  [
+   "e4",
+   "I'm just tired. Three out of ten. Take a nap and meet us out."
+  ],
+  [
+   "cta",
+   "Send this to the friend who always bails. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "EXCUSES \u00b7 RATED",
+  "e1": "0/10 \u00b7 SNOWING",
+  "e2": "2/10 \u00b7 PARKING",
+  "e3": "10/10 \u00b7 BILLS",
+  "e4": "3/10 \u00b7 TIRED",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-07-bail-excuses-rated",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Buffalo! Your out-of-town friends are visiting for the holidays. Here's your translator."
+  ],
+  [
+   "w1",
+   "Pop. That's soda. Don't argue."
+  ],
+  [
+   "w2",
+   "Wings. Not Buffalo wings. Just wings."
+  ],
+  [
+   "w3",
+   "The 190. The 33. The 90. Every highway gets a the."
+  ],
+  [
+   "w4",
+   "Beef on weck. Roast beef on a salty caraway roll. Just order it."
+  ],
+  [
+   "cta",
+   "Send this to your friend from out of town. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "BUFFALO \u00b7 TRANSLATOR",
+  "w1": "SODA \u00b7 POP",
+  "w2": "WINGS \u00b7 JUST WINGS",
+  "w3": "THE 190 \u00b7 HIGHWAYS",
+  "w4": "SANDWICH \u00b7 BEEF ON WECK",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-11-buffalo-translator",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

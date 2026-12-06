@@ -1,0 +1,41 @@
+{
+ "lines": [
+  [
+   "hook",
+   "Listen! A Buffalo night out is basically a Bills game."
+  ],
+  [
+   "q1",
+   "First quarter. Pregame at your buddy's place. Everybody's still on time."
+  ],
+  [
+   "q2",
+   "Second quarter. You hit the bars. Somebody orders wings."
+  ],
+  [
+   "q3",
+   "Halftime. Somebody's ex walks in. Stay focused."
+  ],
+  [
+   "q4",
+   "Fourth quarter. Last call is the two-minute warning. Book the Uber."
+  ],
+  [
+   "cta",
+   "Victory formation? Everybody home safe. Send this to your crew. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "NIGHT OUT \u00b7 GAME DAY",
+  "q1": "1ST QTR \u00b7 PREGAME",
+  "q2": "2ND QTR \u00b7 BARS",
+  "q3": "HALFTIME \u00b7 DRAMA",
+  "q4": "4TH QTR \u00b7 LAST CALL",
+  "cta": "716 AFTER DARK"
+ },
+ "id": "2026-12-09-night-out-bills-game",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
