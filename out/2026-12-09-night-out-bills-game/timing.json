@@ -1,0 +1,161 @@
+{
+ "sr": 24000,
+ "duration": 29.28933333333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! A Buffalo night out is basically a Bills game.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.6338333333333334
+    },
+    {
+     "text": "A Buffalo night out is basically a Bills game.",
+     "start": 1.0197399545199863,
+     "end": 3.3085316211866527
+    }
+   ],
+   "end": 3.3085316211866527
+  },
+  {
+   "key": "q1",
+   "text": "First quarter. Pregame at your buddy's place. Everybody's still on time.",
+   "start": 3.6992029517963108,
+   "sentences": [
+    {
+     "text": "First quarter.",
+     "start": 3.6992029517963108,
+     "end": 4.444661285129644
+    },
+    {
+     "text": "Pregame at your buddy's place.",
+     "start": 4.856736042972833,
+     "end": 6.2219860429728335
+    },
+    {
+     "text": "Everybody's still on time.",
+     "start": 6.441462984732875,
+     "end": 7.538296318066209
+    }
+   ],
+   "end": 7.538296318066209
+  },
+  {
+   "key": "q2",
+   "text": "Second quarter. You hit the bars. Somebody orders wings.",
+   "start": 7.9613104064279705,
+   "sentences": [
+    {
+     "text": "Second quarter.",
+     "start": 7.9613104064279705,
+     "end": 8.801643739761303
+    },
+    {
+     "text": "You hit the bars.",
+     "start": 9.19089885311431,
+     "end": 10.13977385311431
+    },
+    {
+     "text": "Somebody orders wings.",
+     "start": 10.358557801503496,
+     "end": 11.552557801503497
+    }
+   ],
+   "end": 11.552557801503497
+  },
+  {
+   "key": "q3",
+   "text": "Halftime. Somebody's ex walks in. Stay focused.",
+   "start": 11.973182403091409,
+   "sentences": [
+    {
+     "text": "Halftime.",
+     "start": 11.973182403091409,
+     "end": 12.550432403091408
+    },
+    {
+     "text": "Somebody's ex walks in.",
+     "start": 12.913432055766767,
+     "end": 14.207473722433434
+    },
+    {
+     "text": "Stay focused.",
+     "start": 14.444288715249229,
+     "end": 15.21566371524923
+    }
+   ],
+   "end": 15.21566371524923
+  },
+  {
+   "key": "q4",
+   "text": "Fourth quarter. Last call is the two-minute warning. Book the Uber.",
+   "start": 15.599531570829498,
+   "sentences": [
+    {
+     "text": "Fourth quarter.",
+     "start": 15.599531570829498,
+     "end": 16.248823237496165
+    },
+    {
+     "text": "Last call is the two-minute warning.",
+     "start": 16.616080278563675,
+     "end": 18.368371945230344
+    },
+    {
+     "text": "Book the Uber.",
+     "start": 18.604748866309183,
+     "end": 19.60191553297585
+    }
+   ],
+   "end": 19.60191553297585
+  },
+  {
+   "key": "cta",
+   "text": "Victory formation? Everybody home safe. Send this to your crew. I'm Chip. This is 716 After Dark.",
+   "start": 20.0493711114483,
+   "sentences": [
+    {
+     "text": "Victory formation?",
+     "start": 20.0493711114483,
+     "end": 21.110704444781632
+    },
+    {
+     "text": "Everybody home safe.",
+     "start": 21.480608601673605,
+     "end": 22.740733601673604
+    },
+    {
+     "text": "Send this to your crew.",
+     "start": 23.118592718842166,
+     "end": 24.2276760521755
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 24.47379284685097,
+     "end": 25.056042846850968
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 25.491859562247527,
+     "end": 28.26331789558086
+    }
+   ],
+   "end": 28.26331789558086
+  }
+ ],
+ "pills": {
+  "hook": "NIGHT OUT \u00b7 GAME DAY",
+  "q1": "1ST QTR \u00b7 PREGAME",
+  "q2": "2ND QTR \u00b7 BARS",
+  "q3": "HALFTIME \u00b7 DRAMA",
+  "q4": "4TH QTR \u00b7 LAST CALL",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

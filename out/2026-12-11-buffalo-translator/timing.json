@@ -1,0 +1,161 @@
+{
+ "sr": 24000,
+ "duration": 28.890625,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Buffalo! Your out-of-town friends are visiting for the holidays. Here's your translator.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Buffalo!",
+     "start": 0.05,
+     "end": 0.6004583333333334
+    },
+    {
+     "text": "Your out-of-town friends are visiting for the holidays.",
+     "start": 0.9863649545199864,
+     "end": 3.273989954519986
+    },
+    {
+     "text": "Here's your translator.",
+     "start": 3.497230714868362,
+     "end": 4.523230714868362
+    }
+   ],
+   "end": 4.523230714868362
+  },
+  {
+   "key": "w1",
+   "text": "Pop. That's soda. Don't argue.",
+   "start": 4.95590921060371,
+   "sentences": [
+    {
+     "text": "Pop.",
+     "start": 4.95590921060371,
+     "end": 5.878450877270376
+    },
+    {
+     "text": "That's soda.",
+     "start": 6.24424578020378,
+     "end": 6.940662446870447
+    },
+    {
+     "text": "Don't argue.",
+     "start": 7.343533007214982,
+     "end": 8.398699673881648
+    }
+   ],
+   "end": 8.398699673881648
+  },
+  {
+   "key": "w2",
+   "text": "Wings. Not Buffalo wings. Just wings.",
+   "start": 8.807417542902305,
+   "sentences": [
+    {
+     "text": "Wings.",
+     "start": 8.807417542902305,
+     "end": 9.365209209568972
+    },
+    {
+     "text": "Not Buffalo wings.",
+     "start": 9.729849123550949,
+     "end": 10.871515790217614
+    },
+    {
+     "text": "Just wings.",
+     "start": 11.272110648872768,
+     "end": 11.950902315539436
+    }
+   ],
+   "end": 11.950902315539436
+  },
+  {
+   "key": "w3",
+   "text": "The 190. The 33. The 90. Every highway gets a the.",
+   "start": 12.332051950848562,
+   "sentences": [
+    {
+     "text": "The 190.",
+     "start": 12.332051950848562,
+     "end": 13.120885284181895
+    },
+    {
+     "text": "The 33.",
+     "start": 13.515576938874887,
+     "end": 14.353076938874887
+    },
+    {
+     "text": "The 90.",
+     "start": 14.718665372760857,
+     "end": 15.30712370609419
+    },
+    {
+     "text": "Every highway gets a the.",
+     "start": 15.674380747161699,
+     "end": 17.2022557471617
+    }
+   ],
+   "end": 17.2022557471617
+  },
+  {
+   "key": "w4",
+   "text": "Beef on weck. Roast beef on a salty caraway roll. Just order it.",
+   "start": 17.615915359049673,
+   "sentences": [
+    {
+     "text": "Beef on weck.",
+     "start": 17.615915359049673,
+     "end": 18.54558202571634
+    },
+    {
+     "text": "Roast beef on a salty caraway roll.",
+     "start": 18.971730195690103,
+     "end": 20.6983551956901
+    },
+    {
+     "text": "Just order it.",
+     "start": 20.920297689825286,
+     "end": 22.010797689825285
+    }
+   ],
+   "end": 22.010797689825285
+  },
+  {
+   "key": "cta",
+   "text": "Send this to your friend from out of town. I'm Chip. This is 716 After Dark.",
+   "start": 22.407549762852273,
+   "sentences": [
+    {
+     "text": "Send this to your friend from out of town.",
+     "start": 22.407549762852273,
+     "end": 24.061424762852273
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 24.307541557527742,
+     "end": 25.022874890861075
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 25.458691606257634,
+     "end": 27.864524939590968
+    }
+   ],
+   "end": 27.864524939590968
+  }
+ ],
+ "pills": {
+  "hook": "BUFFALO \u00b7 TRANSLATOR",
+  "w1": "SODA \u00b7 POP",
+  "w2": "WINGS \u00b7 JUST WINGS",
+  "w3": "THE 190 \u00b7 HIGHWAYS",
+  "w4": "SANDWICH \u00b7 BEEF ON WECK",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "sr": 24000,
+ "duration": 29.850125,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! I'm rating your excuses for bailing on the plans.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.6110833333333334
+    },
+    {
+     "text": "I'm rating your excuses for bailing on the plans.",
+     "start": 1.0469125621820585,
+     "end": 3.5147042288487254
+    }
+   ],
+   "end": 3.5147042288487254
+  },
+  {
+   "key": "e1",
+   "text": "It's snowing. Zero out of ten. It's Buffalo. It's always snowing.",
+   "start": 3.925869402548272,
+   "sentences": [
+    {
+     "text": "It's snowing.",
+     "start": 3.925869402548272,
+     "end": 4.724869402548272
+    },
+    {
+     "text": "Zero out of ten.",
+     "start": 5.088732316438417,
+     "end": 6.01894064977175
+    },
+    {
+     "text": "It's Buffalo.",
+     "start": 6.274361815787333,
+     "end": 6.944945149120666
+    },
+    {
+     "text": "It's always snowing.",
+     "start": 7.31247555247584,
+     "end": 8.396058885809174
+    }
+   ],
+   "end": 8.396058885809174
+  },
+  {
+   "key": "e2",
+   "text": "I can't find parking. Two out of ten. Split an Uber. Problem solved.",
+   "start": 8.823013078305056,
+   "sentences": [
+    {
+     "text": "I can't find parking.",
+     "start": 8.823013078305056,
+     "end": 10.02872141163839
+    },
+    {
+     "text": "Two out of ten.",
+     "start": 10.28838720666926,
+     "end": 10.957345540002592
+    },
+    {
+     "text": "Split an Uber.",
+     "start": 11.183651052682704,
+     "end": 11.99281771934937
+    },
+    {
+     "text": "Problem solved.",
+     "start": 12.359693498044503,
+     "end": 13.163193498044503
+    }
+   ],
+   "end": 13.163193498044503
+  },
+  {
+   "key": "e3",
+   "text": "The Bills game ran long. Ten out of ten. Totally valid. We understand.",
+   "start": 13.576319958759647,
+   "sentences": [
+    {
+     "text": "The Bills game ran long.",
+     "start": 13.576319958759647,
+     "end": 14.824069958759647
+    },
+    {
+     "text": "Ten out of ten.",
+     "start": 15.051621782765745,
+     "end": 15.993663449432411
+    },
+    {
+     "text": "Totally valid.",
+     "start": 16.236113717614398,
+     "end": 17.084155384281065
+    },
+    {
+     "text": "We understand.",
+     "start": 17.448884224767383,
+     "end": 18.299134224767382
+    }
+   ],
+   "end": 18.299134224767382
+  },
+  {
+   "key": "e4",
+   "text": "I'm just tired. Three out of ten. Take a nap and meet us out.",
+   "start": 18.7246323350796,
+   "sentences": [
+    {
+     "text": "I'm just tired.",
+     "start": 18.7246323350796,
+     "end": 19.6151323350796
+    },
+    {
+     "text": "Three out of ten.",
+     "start": 20.0509283111362,
+     "end": 20.826969977802868
+    },
+    {
+     "text": "Take a nap and meet us out.",
+     "start": 21.073240021757993,
+     "end": 22.45536502175799
+    }
+   ],
+   "end": 22.45536502175799
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend who always bails. I'm Chip. This is 716 After Dark.",
+   "start": 22.882336761732667,
+   "sentences": [
+    {
+     "text": "Send this to the friend who always bails.",
+     "start": 22.882336761732667,
+     "end": 25.033961761732666
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 25.2529311400528,
+     "end": 25.853722806719468
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 26.260566120530697,
+     "end": 28.86839945386403
+    }
+   ],
+   "end": 28.86839945386403
+  }
+ ],
+ "pills": {
+  "hook": "EXCUSES \u00b7 RATED",
+  "e1": "0/10 \u00b7 SNOWING",
+  "e2": "2/10 \u00b7 PARKING",
+  "e3": "10/10 \u00b7 BILLS",
+  "e4": "3/10 \u00b7 TIRED",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
