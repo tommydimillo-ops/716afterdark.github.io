@@ -1,14 +1,12 @@
 {
- "at": "2026-12-05T23:01:06.067451+00:00",
- "posted": 2,
+ "at": "2026-12-06T00:30:12.110240+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[22:09:35] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[22:09:35] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
-  "[22:09:35] Waiting until 2026-12-05T18:00:00-05:00 for 1 upcoming item(s)",
-  "[23:00:01] Posting 2026-12-05-december-hot-takes (reel)",
-  "[23:00:31]   posted https://www.instagram.com/reel/DglaMKjAmnB/",
-  "[23:00:34] Posting 2026-12-05-only-in-buffalo (reel)",
-  "[23:01:04]   posted https://www.instagram.com/reel/DglaQN1pecb/"
+  "[23:54:29] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[23:54:29] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[23:54:30] Waiting until 2026-12-05T19:30:00-05:00 for 1 upcoming item(s)",
+  "[00:30:01] Posting 2026-12-05-regroup-spot-tip (story)",
+  "[00:30:10]   posted https://www.instagram.com/stories/716afterdark/4045800316212357342"
  ]
 }
