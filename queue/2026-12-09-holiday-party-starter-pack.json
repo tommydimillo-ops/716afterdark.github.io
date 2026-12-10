@@ -17,5 +17,6 @@
    "kind": "image"
   }
  ],
- "status": "queued"
+ "status": "failed",
+ "error": "More than 6 h late, not posted"
 }
