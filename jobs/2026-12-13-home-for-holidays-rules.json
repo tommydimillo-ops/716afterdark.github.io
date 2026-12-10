@@ -1,0 +1,9 @@
+{"id":"2026-12-13-home-for-holidays-rules","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Rules! You're home in Buffalo for the holidays. Here's how it goes."],
+  ["r1","Rule one. You will see someone from high school at the bar. Just wave. You don't have to catch up."],
+  ["r2","Rule two. Your mom will ask where your real coat is. She's right. Wear the coat."],
+  ["r3","Rule three. Somebody says one drink. It is never one drink. So plan your ride home first."],
+  ["r4","Rule four. Wings with the old crew. Non-negotiable."],
+  ["cta","Send this to whoever's flying home. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"HOLIDAY RULES","r1":"RULE 1","r2":"RULE 2","r3":"RULE 3","r4":"RULE 4","cta":"716 AFTER DARK"}}
