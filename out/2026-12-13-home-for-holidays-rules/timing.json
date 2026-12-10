@@ -1,0 +1,171 @@
+{
+ "sr": 24000,
+ "duration": 33.10875,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Rules! You're home in Buffalo for the holidays. Here's how it goes.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Rules!",
+     "start": 0.05,
+     "end": 0.5467500000000001
+    },
+    {
+     "text": "You're home in Buffalo for the holidays.",
+     "start": 0.9825792288487252,
+     "end": 2.753204228848725
+    },
+    {
+     "text": "Here's how it goes.",
+     "start": 2.9881557566770374,
+     "end": 3.873822423343704
+    }
+   ],
+   "end": 3.873822423343704
+  },
+  {
+   "key": "r1",
+   "text": "Rule one. You will see someone from high school at the bar. Just wave. You don't have to catch up.",
+   "start": 4.255878482928356,
+   "sentences": [
+    {
+     "text": "Rule one.",
+     "start": 4.255878482928356,
+     "end": 4.811086816261689
+    },
+    {
+     "text": "You will see someone from high school at the bar.",
+     "start": 5.236788759620993,
+     "end": 7.21445542628766
+    },
+    {
+     "text": "Just wave.",
+     "start": 7.434973668300765,
+     "end": 8.301640334967432
+    },
+    {
+     "text": "You don't have to catch up.",
+     "start": 8.708263375439701,
+     "end": 10.030471708773035
+    }
+   ],
+   "end": 10.030471708773035
+  },
+  {
+   "key": "r2",
+   "text": "Rule two. Your mom will ask where your real coat is. She's right. Wear the coat.",
+   "start": 10.484886850077055,
+   "sentences": [
+    {
+     "text": "Rule two.",
+     "start": 10.484886850077055,
+     "end": 11.110886850077055
+    },
+    {
+     "text": "Your mom will ask where your real coat is.",
+     "start": 11.488062704543907,
+     "end": 13.25514603787724
+    },
+    {
+     "text": "She's right.",
+     "start": 13.475271505094321,
+     "end": 14.137688171760988
+    },
+    {
+     "text": "Wear the coat.",
+     "start": 14.531141943870649,
+     "end": 15.290433610537315
+    }
+   ],
+   "end": 15.290433610537315
+  },
+  {
+   "key": "r3",
+   "text": "Rule three. Somebody says one drink. It is never one drink. So plan your ride home first.",
+   "start": 15.688649302547985,
+   "sentences": [
+    {
+     "text": "Rule three.",
+     "start": 15.688649302547985,
+     "end": 16.552149302547985
+    },
+    {
+     "text": "Somebody says one drink.",
+     "start": 16.956233082851295,
+     "end": 18.488899749517962
+    },
+    {
+     "text": "It is never one drink.",
+     "start": 18.707737053809755,
+     "end": 20.07727872047642
+    },
+    {
+     "text": "So plan your ride home first.",
+     "start": 20.320420497797688,
+     "end": 21.76550383113102
+    }
+   ],
+   "end": 21.76550383113102
+  },
+  {
+   "key": "r4",
+   "text": "Rule four. Wings with the old crew. Non-negotiable.",
+   "start": 22.22308960599045,
+   "sentences": [
+    {
+     "text": "Rule four.",
+     "start": 22.22308960599045,
+     "end": 22.765172939323783
+    },
+    {
+     "text": "Wings with the old crew.",
+     "start": 23.17562301258232,
+     "end": 24.787789679248988
+    },
+    {
+     "text": "Non-negotiable.",
+     "start": 25.031773530663088,
+     "end": 26.012273530663087
+    }
+   ],
+   "end": 26.012273530663087
+  },
+  {
+   "key": "cta",
+   "text": "Send this to whoever's flying home. I'm Chip. This is 716 After Dark.",
+   "start": 26.395469942723324,
+   "sentences": [
+    {
+     "text": "Send this to whoever's flying home.",
+     "start": 26.395469942723324,
+     "end": 28.14413660938999
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 28.388242597676726,
+     "end": 28.899409264343394
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 29.263376409414576,
+     "end": 32.112626409414574
+    }
+   ],
+   "end": 32.112626409414574
+  }
+ ],
+ "pills": {
+  "hook": "HOLIDAY RULES",
+  "r1": "RULE 1",
+  "r2": "RULE 2",
+  "r3": "RULE 3",
+  "r4": "RULE 4",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
