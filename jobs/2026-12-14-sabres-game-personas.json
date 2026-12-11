@@ -1,0 +1,8 @@
+{"id":"2026-12-14-sabres-game-personas","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Okay! Which one are you at a Sabres game?"],
+  ["t1","The jersey guy. Wearing a jersey older than half the roster. Swears it's lucky."],
+  ["t2","The believer. Down two in the second period? This is our year. Every year."],
+  ["t3","The snack runner. Misses every single goal. Always back in time for the replay."],
+  ["t4","The camera hunter. Waves at the big screen all night. Never once makes it on."],
+  ["cta","Tag your Sabres crew. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"WHO ARE YOU?","t1":"THE JERSEY GUY","t2":"THE BELIEVER","t3":"THE SNACK RUNNER","t4":"THE CAMERA HUNTER","cta":"716 AFTER DARK"}}
