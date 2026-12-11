@@ -1,0 +1,156 @@
+{
+ "sr": 24000,
+ "duration": 30.149375,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Which one are you at a Sabres game?",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.6332916666666667
+    },
+    {
+     "text": "Which one are you at a Sabres game?",
+     "start": 1.069120895515392,
+     "end": 2.569495895515392
+    }
+   ],
+   "end": 2.569495895515392
+  },
+  {
+   "key": "t1",
+   "text": "The jersey guy. Wearing a jersey older than half the roster. Swears it's lucky.",
+   "start": 2.9806610692149387,
+   "sentences": [
+    {
+     "text": "The jersey guy.",
+     "start": 2.9806610692149387,
+     "end": 3.596619402548272
+    },
+    {
+     "text": "Wearing a jersey older than half the roster.",
+     "start": 3.960482316438417,
+     "end": 5.7311073164384165
+    },
+    {
+     "text": "Swears it's lucky.",
+     "start": 5.986528482453999,
+     "end": 6.991486815787333
+    }
+   ],
+   "end": 6.991486815787333
+  },
+  {
+   "key": "t2",
+   "text": "The believer. Down two in the second period? This is our year. Every year.",
+   "start": 7.377393739310266,
+   "sentences": [
+    {
+     "text": "The believer.",
+     "start": 7.377393739310266,
+     "end": 8.085310405976932
+    },
+    {
+     "text": "Down two in the second period?",
+     "start": 8.4919334464492,
+     "end": 10.059891779782534
+    },
+    {
+     "text": "This is our year.",
+     "start": 10.427751656076264,
+     "end": 11.846751656076265
+    },
+    {
+     "text": "Every year.",
+     "start": 12.073057168756376,
+     "end": 13.17589050208971
+    }
+   ],
+   "end": 13.17589050208971
+  },
+  {
+   "key": "t3",
+   "text": "The snack runner. Misses every single goal. Always back in time for the replay.",
+   "start": 13.5611100697196,
+   "sentences": [
+    {
+     "text": "The snack runner.",
+     "start": 13.5611100697196,
+     "end": 14.243151736386267
+    },
+    {
+     "text": "Misses every single goal.",
+     "start": 14.636605508495927,
+     "end": 16.434522175162595
+    },
+    {
+     "text": "Always back in time for the replay.",
+     "start": 16.66207399916869,
+     "end": 18.38536566583536
+    }
+   ],
+   "end": 18.38536566583536
+  },
+  {
+   "key": "t4",
+   "text": "The camera hunter. Waves at the big screen all night. Never once makes it on.",
+   "start": 18.809653635153836,
+   "sentences": [
+    {
+     "text": "The camera hunter.",
+     "start": 18.809653635153836,
+     "end": 19.711945301820503
+    },
+    {
+     "text": "Waves at the big screen all night.",
+     "start": 20.07667414230682,
+     "end": 21.89367414230682
+    },
+    {
+     "text": "Never once makes it on.",
+     "start": 22.136815919628088,
+     "end": 23.508482586294754
+    }
+   ],
+   "end": 23.508482586294754
+  },
+  {
+   "key": "cta",
+   "text": "Tag your Sabres crew. I'm Chip. This is 716 After Dark.",
+   "start": 23.966068361154182,
+   "sentences": [
+    {
+     "text": "Tag your Sabres crew.",
+     "start": 23.966068361154182,
+     "end": 24.949110027820847
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 25.195380071775972,
+     "end": 25.833963405109305
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 26.240603157466136,
+     "end": 29.166603157466135
+    }
+   ],
+   "end": 29.166603157466135
+  }
+ ],
+ "pills": {
+  "hook": "WHO ARE YOU?",
+  "t1": "THE JERSEY GUY",
+  "t2": "THE BELIEVER",
+  "t3": "THE SNACK RUNNER",
+  "t4": "THE CAMERA HUNTER",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
