@@ -1,9 +1,12 @@
 {
- "at": "2026-12-11T10:24:05.553295+00:00",
- "posted": 0,
+ "at": "2026-12-11T17:00:34.698024+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[10:24:04] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[10:24:04] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself"
+  "[16:09:28] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[16:09:28] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[16:09:29] Waiting until 2026-12-11T12:00:00-05:00 for 1 upcoming item(s)",
+  "[17:00:02] Posting 2026-12-11-buffalo-translator (reel)",
+  "[17:00:33]   posted https://www.instagram.com/reel/Dg0Nw03BfLz/"
  ]
 }
