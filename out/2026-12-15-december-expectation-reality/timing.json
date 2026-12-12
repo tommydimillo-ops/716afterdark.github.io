@@ -1,0 +1,156 @@
+{
+ "sr": 24000,
+ "duration": 38.593375,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! A December night out in Buffalo. Expectation versus reality.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.6667500000000001
+    },
+    {
+     "text": "A December night out in Buffalo.",
+     "start": 1.1025792288487253,
+     "end": 2.6785792288487253
+    },
+    {
+     "text": "Expectation versus reality.",
+     "start": 2.9135307566770376,
+     "end": 4.490155756677037
+    }
+   ],
+   "end": 4.490155756677037
+  },
+  {
+   "key": "e1",
+   "text": "Expectation: cute outfit, no coat. Reality: a parka over the cute outfit. Nobody sees the outfit.",
+   "start": 4.872211816261689,
+   "sentences": [
+    {
+     "text": "Expectation: cute outfit, no coat.",
+     "start": 4.872211816261689,
+     "end": 7.10558681626169
+    },
+    {
+     "text": "Reality: a parka over the cute outfit.",
+     "start": 7.361007982277273,
+     "end": 9.474674648943939
+    },
+    {
+     "text": "Nobody sees the outfit.",
+     "start": 9.695192890957044,
+     "end": 11.136942890957044
+    }
+   ],
+   "end": 11.136942890957044
+  },
+  {
+   "key": "e2",
+   "text": "Expectation: we're leaving at nine. Reality: you leave at ten thirty, because somebody lost a glove.",
+   "start": 11.563897083452927,
+   "sentences": [
+    {
+     "text": "Expectation: we're leaving at nine.",
+     "start": 11.563897083452927,
+     "end": 13.483397083452926
+    },
+    {
+     "text": "Reality: you leave at ten thirty, because somebody lost a glove.",
+     "start": 13.743062878483796,
+     "end": 16.66289621181713
+    }
+   ],
+   "end": 16.66289621181713
+  },
+  {
+   "key": "e3",
+   "text": "Expectation: one quick drink on Chippewa. Reality: three spots, a pizza stop, and a new best friend from Lockport.",
+   "start": 17.058930859007326,
+   "sentences": [
+    {
+     "text": "Expectation: one quick drink on Chippewa.",
+     "start": 17.058930859007326,
+     "end": 19.675722525673994
+    },
+    {
+     "text": "Reality: three spots, a pizza stop, and a new best friend from Lockport.",
+     "start": 19.895847992891074,
+     "end": 23.53188965955774
+    }
+   ],
+   "end": 23.53188965955774
+  },
+  {
+   "key": "e4",
+   "text": "Expectation: home by midnight. Reality: home by midnight. Because the Uber was booked before the first round. Legend.",
+   "start": 23.945016120272886,
+   "sentences": [
+    {
+     "text": "Expectation: home by midnight.",
+     "start": 23.945016120272886,
+     "end": 25.752057786939552
+    },
+    {
+     "text": "Reality: home by midnight.",
+     "start": 25.97960961094565,
+     "end": 27.578734610945652
+    },
+    {
+     "text": "Because the Uber was booked before the first round.",
+     "start": 27.82118487912764,
+     "end": 29.78993487912764
+    },
+    {
+     "text": "Legend.",
+     "start": 30.00877218341943,
+     "end": 30.616438850086098
+    }
+   ],
+   "end": 30.616438850086098
+  },
+  {
+   "key": "cta",
+   "text": "Which one is you? Send this to the group chat. I'm Chip. This is 716 After Dark.",
+   "start": 31.041936960398317,
+   "sentences": [
+    {
+     "text": "Which one is you?",
+     "start": 31.041936960398317,
+     "end": 32.00193696039832
+    },
+    {
+     "text": "Send this to the group chat.",
+     "start": 32.37236354004643,
+     "end": 33.657905206713096
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 33.90417525066822,
+     "end": 34.62142525066822
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 35.02806500302505,
+     "end": 37.61056500302505
+    }
+   ],
+   "end": 37.61056500302505
+  }
+ ],
+ "pills": {
+  "hook": "EXPECTATION VS REALITY",
+  "e1": "THE OUTFIT",
+  "e2": "LEAVING AT 9",
+  "e3": "ONE QUICK DRINK",
+  "e4": "THE RIDE HOME",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
