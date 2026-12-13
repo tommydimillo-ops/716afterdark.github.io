@@ -1,0 +1,176 @@
+{
+ "sr": 24000,
+ "duration": 35.37229166666667,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Three home games. Three nights. Here's your Buffalo game plan.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.5847083333333334
+    },
+    {
+     "text": "Three home games.",
+     "start": 0.9706149545199865,
+     "end": 1.9030316211866531
+    },
+    {
+     "text": "Three nights.",
+     "start": 2.2750995551006135,
+     "end": 2.977557888433947
+    },
+    {
+     "text": "Here's your Buffalo game plan.",
+     "start": 3.389632646277135,
+     "end": 4.904382646277135
+    }
+   ],
+   "end": 4.904382646277135
+  },
+  {
+   "key": "fri",
+   "text": "Tonight. Sabres and Canadiens at KeyBank Center. Puck drop at seven. Grab dinner downtown first.",
+   "start": 5.288467294357209,
+   "sentences": [
+    {
+     "text": "Tonight.",
+     "start": 5.288467294357209,
+     "end": 5.751883961023875
+    },
+    {
+     "text": "Sabres and Canadiens at KeyBank Center.",
+     "start": 6.15475452136841,
+     "end": 8.635546188035077
+    },
+    {
+     "text": "Puck drop at seven.",
+     "start": 8.869099256046882,
+     "end": 9.991099256046882
+    },
+    {
+     "text": "Grab dinner downtown first.",
+     "start": 10.209883204436068,
+     "end": 11.606299871102735
+    }
+   ],
+   "end": 11.606299871102735
+  },
+  {
+   "key": "sat",
+   "text": "Saturday. Bills and Bears. Eight twenty, prime time, at Highmark Stadium. Layer up. Then layer up again.",
+   "start": 12.026924472690647,
+   "sentences": [
+    {
+     "text": "Saturday.",
+     "start": 12.026924472690647,
+     "end": 12.58550780602398
+    },
+    {
+     "text": "Bills and Bears.",
+     "start": 12.94850745869934,
+     "end": 13.961757458699338
+    },
+    {
+     "text": "Eight twenty, prime time, at Highmark Stadium.",
+     "start": 14.35644911339233,
+     "end": 16.838990780058996
+    },
+    {
+     "text": "Layer up.",
+     "start": 17.058343840390577,
+     "end": 17.60155217372391
+    },
+    {
+     "text": "Then layer up again.",
+     "start": 17.96880921479142,
+     "end": 19.104725881458087
+    }
+   ],
+   "end": 19.104725881458087
+  },
+  {
+   "key": "sun",
+   "text": "Sunday. Sabres and Kings, back downtown. Check the start time on the Sabres site.",
+   "start": 19.51838549334606,
+   "sentences": [
+    {
+     "text": "Sunday.",
+     "start": 19.51838549334606,
+     "end": 19.989760493346058
+    },
+    {
+     "text": "Sabres and Kings, back downtown.",
+     "start": 20.415908663319822,
+     "end": 22.206491996653156
+    },
+    {
+     "text": "Check the start time on the Sabres site.",
+     "start": 22.42843449078834,
+     "end": 24.202601157455007
+    }
+   ],
+   "end": 24.202601157455007
+  },
+  {
+   "key": "safe",
+   "text": "Every night, same rule. Book the Uber before the first drink.",
+   "start": 24.599353230481995,
+   "sentences": [
+    {
+     "text": "Every night, same rule.",
+     "start": 24.599353230481995,
+     "end": 25.96043656381533
+    },
+    {
+     "text": "Book the Uber before the first drink.",
+     "start": 26.206553358490797,
+     "end": 27.9626783584908
+    }
+   ],
+   "end": 27.9626783584908
+  },
+  {
+   "key": "cta",
+   "text": "Which night are you in? Comment below. I'm Chip. This is 716 After Dark.",
+   "start": 28.42028590965719,
+   "sentences": [
+    {
+     "text": "Which night are you in?",
+     "start": 28.42028590965719,
+     "end": 29.395952576323854
+    },
+    {
+     "text": "Comment below.",
+     "start": 29.741195576829845,
+     "end": 30.275987243496512
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 30.667721681468574,
+     "end": 31.233555014801908
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 31.67165542324934,
+     "end": 34.39094708991601
+    }
+   ],
+   "end": 34.39094708991601
+  }
+ ],
+ "pills": {
+  "hook": "3 GAMES \u00b7 3 NIGHTS",
+  "fri": "FRI \u00b7 SABRES 7 PM",
+  "sat": "SAT \u00b7 BILLS 8:20 PM",
+  "sun": "SUN \u00b7 SABRES",
+  "safe": "THE RIDE HOME",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
