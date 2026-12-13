@@ -1,0 +1,9 @@
+{"id":"2026-12-16-every-holiday-party","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Listen! Every Buffalo holiday party. Same five things. Every single year."],
+  ["t1","One. Somebody shows up in shorts. It's nineteen degrees out. He says he's fine."],
+  ["t2","Two. The wing dip debate. Blue cheese or ranch. Friendships end right here."],
+  ["t3","Three. Somebody's uncle brings up the Bills. The party is over. It's a film session now."],
+  ["t4","Four. Your cousin says she's leaving. She keeps saying it. For two hours."],
+  ["t5","Five. The smart one booked the ride home before the first eggnog. Be that one."],
+  ["cta","Tag who does number four. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"EVERY HOLIDAY PARTY","t1":"THE SHORTS GUY","t2":"THE DIP DEBATE","t3":"BILLS FILM SESSION","t4":"THE LONG GOODBYE","t5":"THE RIDE HOME","cta":"716 AFTER DARK"}}
