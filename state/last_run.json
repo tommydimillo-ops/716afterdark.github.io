@@ -1,9 +1,12 @@
 {
- "at": "2026-12-14T18:12:25.632348+00:00",
- "posted": 0,
+ "at": "2026-12-14T23:00:36.076906+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[18:12:25] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[18:12:25] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself"
+  "[22:09:12] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[22:09:12] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[22:09:12] Waiting until 2026-12-14T18:00:00-05:00 for 1 upcoming item(s)",
+  "[23:00:01] Posting 2026-12-14-sabres-game-personas (reel)",
+  "[23:00:34]   posted https://www.instagram.com/reel/Dg8lWL_NRzf/"
  ]
 }
