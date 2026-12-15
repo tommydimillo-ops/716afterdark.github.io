@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-18-home-weekend-game-plan-v2",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ },
+ "lines": [
+  [
+   "hook",
+   "Okay! Three home games. Three nights. Here's your Buffalo game plan."
+  ],
+  [
+   "fri",
+   "Tonight. Sabres and Canadiens at KeyBank Center. Puck drop at seven thirty. Grab dinner downtown first."
+  ],
+  [
+   "sat",
+   "Saturday. Bills and Bears. Eight twenty, prime time, at Highmark Stadium. Layer up. Then layer up again."
+  ],
+  [
+   "sun",
+   "Sunday. Sabres and Kings, back downtown. Check the start time on the Sabres site."
+  ],
+  [
+   "safe",
+   "Every night, same rule. Book the Uber before the first drink."
+  ],
+  [
+   "cta",
+   "Which night are you in? Comment below. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "3 GAMES \u00b7 3 NIGHTS",
+  "fri": "FRI \u00b7 SABRES 7:30 PM",
+  "sat": "SAT \u00b7 BILLS 8:20 PM",
+  "sun": "SUN \u00b7 SABRES",
+  "safe": "THE RIDE HOME",
+  "cta": "716 AFTER DARK"
+ }
+}
