@@ -1,0 +1,166 @@
+{
+ "sr": 24000,
+ "duration": 34.077958333333335,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Your dumbest night-out questions. Real Buffalo answers.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.8015833333333334
+    },
+    {
+     "text": "Your dumbest night-out questions.",
+     "start": 1.2374125621820586,
+     "end": 2.712829228848725
+    },
+    {
+     "text": "Real Buffalo answers.",
+     "start": 2.9477807566770373,
+     "end": 4.302364090010371
+    }
+   ],
+   "end": 4.302364090010371
+  },
+  {
+   "key": "coat",
+   "text": "Do I really need a coat just to walk between bars? Yes. It's December in Buffalo. Wear the coat.",
+   "start": 4.684420149595023,
+   "sentences": [
+    {
+     "text": "Do I really need a coat just to walk between bars?",
+     "start": 4.684420149595023,
+     "end": 7.239711816261689
+    },
+    {
+     "text": "Yes.",
+     "start": 7.601558468117098,
+     "end": 8.27051680145043
+    },
+    {
+     "text": "It's December in Buffalo.",
+     "start": 8.638047204805606,
+     "end": 10.051297204805605
+    },
+    {
+     "text": "Wear the coat.",
+     "start": 10.295271029088966,
+     "end": 11.191937695755632
+    }
+   ],
+   "end": 11.191937695755632
+  },
+  {
+   "key": "dip",
+   "text": "Can I leave without telling anyone? No. Text the group chat before you dip.",
+   "start": 11.646352837059652,
+   "sentences": [
+    {
+     "text": "Can I leave without telling anyone?",
+     "start": 11.646352837059652,
+     "end": 13.213602837059652
+    },
+    {
+     "text": "No.",
+     "start": 13.534202313356477,
+     "end": 14.383910646689811
+    },
+    {
+     "text": "Text the group chat before you dip.",
+     "start": 14.750786425384945,
+     "end": 16.428453092051612
+    }
+   ],
+   "end": 16.428453092051612
+  },
+  {
+   "key": "food",
+   "text": "Wings or pizza at the end of the night? Both. Nobody here is judging you.",
+   "start": 16.841579552766756,
+   "sentences": [
+    {
+     "text": "Wings or pizza at the end of the night?",
+     "start": 16.841579552766756,
+     "end": 18.801371219433424
+    },
+    {
+     "text": "Both.",
+     "start": 19.12373630344206,
+     "end": 19.592694636775395
+    },
+    {
+     "text": "Nobody here is judging you.",
+     "start": 19.996778417078705,
+     "end": 21.20182008374537
+    }
+   ],
+   "end": 21.20182008374537
+  },
+  {
+   "key": "ride",
+   "text": "Can I drive if I only had a couple? No. Uber or Lyft. Every single time.",
+   "start": 21.584785366256007,
+   "sentences": [
+    {
+     "text": "Can I drive if I only had a couple?",
+     "start": 21.584785366256007,
+     "end": 23.245827032922673
+    },
+    {
+     "text": "No.",
+     "start": 23.5902778841278,
+     "end": 24.2179028841278
+    },
+    {
+     "text": "Uber or Lyft.",
+     "start": 24.6536988601844,
+     "end": 25.711115526851067
+    },
+    {
+     "text": "Every single time.",
+     "start": 26.121565600109605,
+     "end": 27.191190600109604
+    }
+   ],
+   "end": 27.191190600109604
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend who needs it. I'm Chip. This is 716 After Dark.",
+   "start": 27.61816234008428,
+   "sentences": [
+    {
+     "text": "Send this to the friend who needs it.",
+     "start": 27.61816234008428,
+     "end": 29.13678734008428
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 29.355756718404415,
+     "end": 29.89934005173775
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 30.30618336554898,
+     "end": 33.09618336554898
+    }
+   ],
+   "end": 33.09618336554898
+  }
+ ],
+ "pills": {
+  "hook": "DUMB QUESTIONS",
+  "coat": "NEED A COAT?",
+  "dip": "LEAVING EARLY?",
+  "food": "WINGS OR PIZZA?",
+  "ride": "DRIVING HOME?",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
