@@ -9,5 +9,7 @@
    "kind": "image"
   }
  ],
- "status": "queued"
+ "status": "posting",
+ "attempts": 1,
+ "posting_since": "2026-12-16T21:30:00.270296+00:00"
 }
