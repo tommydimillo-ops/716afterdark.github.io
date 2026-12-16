@@ -1,0 +1,9 @@
+{"id":"2026-12-20-nye-countdown-lockin","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Listen! New Year's Eve is eleven days away. Here's what you lock in now."],
+  ["s1","Step one. Lock the crew. Not maybe. Not we'll see. A real list."],
+  ["s2","Step two. Lock the spot. Ticketed parties can sell out. So check venue pages this week."],
+  ["s3","Step three. Lock the ride home. Midnight rides go fast. Uber, Lyft, or a sober driver."],
+  ["s4","Step four. Lock the coat. Cute is great. Frostbite is not."],
+  ["cta","Save this and send it to the group chat. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"NYE IN 11 DAYS","s1":"LOCK THE CREW","s2":"LOCK THE SPOT","s3":"LOCK THE RIDE","s4":"LOCK THE COAT","cta":"716 AFTER DARK"}}
