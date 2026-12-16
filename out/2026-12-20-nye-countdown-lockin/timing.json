@@ -1,0 +1,181 @@
+{
+ "sr": 24000,
+ "duration": 34.79575,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! New Year's Eve is eleven days away. Here's what you lock in now.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.6431666666666667
+    },
+    {
+     "text": "New Year's Eve is eleven days away.",
+     "start": 1.0789958955153918,
+     "end": 2.710329228848725
+    },
+    {
+     "text": "Here's what you lock in now.",
+     "start": 2.9452807566770374,
+     "end": 4.248739090010371
+    }
+   ],
+   "end": 4.248739090010371
+  },
+  {
+   "key": "s1",
+   "text": "Step one. Lock the crew. Not maybe. Not we'll see. A real list.",
+   "start": 4.6307951495950235,
+   "sentences": [
+    {
+     "text": "Step one.",
+     "start": 4.6307951495950235,
+     "end": 5.350628482928357
+    },
+    {
+     "text": "Lock the crew.",
+     "start": 5.776330426287662,
+     "end": 6.438330426287662
+    },
+    {
+     "text": "Not maybe.",
+     "start": 6.805860829642836,
+     "end": 7.443152496309503
+    },
+    {
+     "text": "Not we'll see.",
+     "start": 7.849775536781772,
+     "end": 8.639150536781772
+    },
+    {
+     "text": "A real list.",
+     "start": 9.07192686183322,
+     "end": 9.977718528499887
+    }
+   ],
+   "end": 9.977718528499887
+  },
+  {
+   "key": "s2",
+   "text": "Step two. Lock the spot. Ticketed parties can sell out. So check venue pages this week.",
+   "start": 10.373753175690082,
+   "sentences": [
+    {
+     "text": "Step two.",
+     "start": 10.373753175690082,
+     "end": 11.487253175690082
+    },
+    {
+     "text": "Lock the spot.",
+     "start": 11.854128954385216,
+     "end": 12.557837287718549
+    },
+    {
+     "text": "Ticketed parties can sell out.",
+     "start": 12.95129105982821,
+     "end": 14.418707726494876
+    },
+    {
+     "text": "So check venue pages this week.",
+     "start": 14.646259550500973,
+     "end": 16.44530121716764
+    }
+   ],
+   "end": 16.44530121716764
+  },
+  {
+   "key": "s3",
+   "text": "Step three. Lock the ride home. Midnight rides go fast. Uber, Lyft, or a sober driver.",
+   "start": 16.869589186486117,
+   "sentences": [
+    {
+     "text": "Step three.",
+     "start": 16.869589186486117,
+     "end": 17.56717251981945
+    },
+    {
+     "text": "Lock the ride home.",
+     "start": 17.93190136030577,
+     "end": 19.110109693639103
+    },
+    {
+     "text": "Midnight rides go fast.",
+     "start": 19.35325147096037,
+     "end": 20.61500147096037
+    },
+    {
+     "text": "Uber, Lyft, or a sober driver.",
+     "start": 20.876479056594327,
+     "end": 22.785895723260992
+    }
+   ],
+   "end": 22.785895723260992
+  },
+  {
+   "key": "s4",
+   "text": "Step four. Lock the coat. Cute is great. Frostbite is not.",
+   "start": 23.21686830018246,
+   "sentences": [
+    {
+     "text": "Step four.",
+     "start": 23.21686830018246,
+     "end": 23.721159966849125
+    },
+    {
+     "text": "Lock the coat.",
+     "start": 24.127799719205957,
+     "end": 24.889216385872622
+    },
+    {
+     "text": "Cute is great.",
+     "start": 25.254165349739512,
+     "end": 26.15191534973951
+    },
+    {
+     "text": "Frostbite is not.",
+     "start": 26.55875866355074,
+     "end": 27.947091996884073
+    }
+   ],
+   "end": 27.947091996884073
+  },
+  {
+   "key": "cta",
+   "text": "Save this and send it to the group chat. I'm Chip. This is 716 After Dark.",
+   "start": 28.329257499208815,
+   "sentences": [
+    {
+     "text": "Save this and send it to the group chat.",
+     "start": 28.329257499208815,
+     "end": 29.932590832542147
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 30.159202760068112,
+     "end": 30.70657776006811
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 31.11111095190308,
+     "end": 33.807152618569745
+    }
+   ],
+   "end": 33.807152618569745
+  }
+ ],
+ "pills": {
+  "hook": "NYE IN 11 DAYS",
+  "s1": "LOCK THE CREW",
+  "s2": "LOCK THE SPOT",
+  "s3": "LOCK THE RIDE",
+  "s4": "LOCK THE COAT",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
