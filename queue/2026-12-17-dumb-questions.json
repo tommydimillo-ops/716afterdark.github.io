@@ -9,5 +9,7 @@
    "kind": "video"
   }
  ],
- "status": "queued"
+ "status": "posting",
+ "attempts": 1,
+ "posting_since": "2026-12-17T23:00:00.256503+00:00"
 }
