@@ -1,0 +1,195 @@
+{
+ "sr": 24000,
+ "duration": 35.505833333333335,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Wait! What day is it? Nobody in Buffalo knows.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Wait!",
+     "start": 0.05,
+     "end": 0.46599999999999997
+    },
+    {
+     "text": "What day is it?",
+     "start": 0.9018292288487251,
+     "end": 1.6874125621820584
+    },
+    {
+     "text": "Nobody in Buffalo knows.",
+     "start": 2.0202605599388344,
+     "end": 3.902927226605501
+    }
+   ],
+   "end": 3.902927226605501
+  },
+  {
+   "key": "s1",
+   "text": "Day one. You're eating leftovers over the sink. In a Bills hoodie. At eleven A M.",
+   "start": 4.284983286190153,
+   "sentences": [
+    {
+     "text": "Day one.",
+     "start": 4.284983286190153,
+     "end": 4.72377495285682
+    },
+    {
+     "text": "You're eating leftovers over the sink.",
+     "start": 5.149476896216124,
+     "end": 6.8098518962161245
+    },
+    {
+     "text": "In a Bills hoodie.",
+     "start": 7.030370138229229,
+     "end": 8.076703471562563
+    },
+    {
+     "text": "At eleven A M.",
+     "start": 8.320677295845924,
+     "end": 9.245052295845923
+    }
+   ],
+   "end": 9.245052295845923
+  },
+  {
+   "key": "s2",
+   "text": "Day two. You go out for one quick drink. You run into your entire high school.",
+   "start": 9.699467437149943,
+   "sentences": [
+    {
+     "text": "Day two.",
+     "start": 9.699467437149943,
+     "end": 10.309300770483276
+    },
+    {
+     "text": "You go out for one quick drink.",
+     "start": 10.686476624950128,
+     "end": 11.959143291616794
+    },
+    {
+     "text": "You run into your entire high school.",
+     "start": 12.179268758833874,
+     "end": 13.879018758833874
+    }
+   ],
+   "end": 13.879018758833874
+  },
+  {
+   "key": "s3",
+   "text": "Day three. The group chat says we should do something. Nobody does anything.",
+   "start": 14.292145219549019,
+   "sentences": [
+    {
+     "text": "Day three.",
+     "start": 14.292145219549019,
+     "end": 14.94814521954902
+    },
+    {
+     "text": "The group chat says we should do something.",
+     "start": 15.327398259559182,
+     "end": 17.196814926225848
+    },
+    {
+     "text": "Nobody does anything.",
+     "start": 17.439265194407835,
+     "end": 18.515265194407835
+    }
+   ],
+   "end": 18.515265194407835
+  },
+  {
+   "key": "s4",
+   "text": "Day four. It's New Year's Eve. Nobody has a plan. Panic.",
+   "start": 18.89823047691847,
+   "sentences": [
+    {
+     "text": "Day four.",
+     "start": 18.89823047691847,
+     "end": 19.946397143585138
+    },
+    {
+     "text": "It's New Year's Eve.",
+     "start": 20.351633439120583,
+     "end": 21.381716772453917
+    },
+    {
+     "text": "Nobody has a plan.",
+     "start": 21.643194358087875,
+     "end": 22.86765269142121
+    },
+    {
+     "text": "Panic.",
+     "start": 23.113922735376335,
+     "end": 23.690089402043
+    }
+   ],
+   "end": 23.690089402043
+  },
+  {
+   "key": "fix",
+   "text": "So fix it now. Pick the spot. Book the ride home. Find the real pants.",
+   "start": 24.117061142017675,
+   "sentences": [
+    {
+     "text": "So fix it now.",
+     "start": 24.117061142017675,
+     "end": 25.08822780868434
+    },
+    {
+     "text": "Pick the spot.",
+     "start": 25.307197187004476,
+     "end": 26.236488853671144
+    },
+    {
+     "text": "Book the ride home.",
+     "start": 26.643332167482374,
+     "end": 27.649707167482372
+    },
+    {
+     "text": "Find the real pants.",
+     "start": 27.86808745452508,
+     "end": 29.146754121191748
+    }
+   ],
+   "end": 29.146754121191748
+  },
+  {
+   "key": "cta",
+   "text": "Tag the friend who lost track. I'm Chip. This is 716 After Dark.",
+   "start": 29.54332499436219,
+   "sentences": [
+    {
+     "text": "Tag the friend who lost track.",
+     "start": 29.54332499436219,
+     "end": 30.89682499436219
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 31.139544909463172,
+     "end": 31.69146157612984
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 32.06211556144517,
+     "end": 34.493073894778504
+    }
+   ],
+   "end": 34.493073894778504
+  }
+ ],
+ "pills": {
+  "hook": "WHAT DAY IS IT?",
+  "s1": "DAY 1: LEFTOVERS",
+  "s2": "DAY 2: ONE DRINK",
+  "s3": "DAY 3: GROUP CHAT",
+  "s4": "DAY 4: PANIC",
+  "fix": "THE FIX",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
