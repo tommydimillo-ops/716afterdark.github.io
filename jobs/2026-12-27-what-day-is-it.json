@@ -1,0 +1,10 @@
+{"id":"2026-12-27-what-day-is-it","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[
+  ["hook","Wait! What day is it? Nobody in Buffalo knows."],
+  ["s1","Day one. You're eating leftovers over the sink. In a Bills hoodie. At eleven A M."],
+  ["s2","Day two. You go out for one quick drink. You run into your entire high school."],
+  ["s3","Day three. The group chat says we should do something. Nobody does anything."],
+  ["s4","Day four. It's New Year's Eve. Nobody has a plan. Panic."],
+  ["fix","So fix it now. Pick the spot. Book the ride home. Find the real pants."],
+  ["cta","Tag the friend who lost track. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"WHAT DAY IS IT?","s1":"DAY 1: LEFTOVERS","s2":"DAY 2: ONE DRINK","s3":"DAY 3: GROUP CHAT","s4":"DAY 4: PANIC","fix":"THE FIX","cta":"716 AFTER DARK"}}
