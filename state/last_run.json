@@ -1,13 +1,12 @@
 {
- "at": "2026-12-17T23:01:20.436437+00:00",
+ "at": "2026-12-18T00:30:12.857655+00:00",
  "posted": 1,
  "failed": 0,
  "log": [
-  "[22:09:23] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[22:09:23] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
-  "[22:09:24] Waiting until 2026-12-17T18:00:00-05:00 for 1 upcoming item(s)",
-  "[23:00:01] Posting 2026-12-17-dumb-questions (reel)",
-  "[23:00:29]   resumable upload failed (video upload failed: 500 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"{\\\\\\\"message\\\\\\\":\\\\\\\"Video Transcoding Error: Video transcode failed, video statu); trying public URL",
-  "[23:01:18]   posted https://www.instagram.com/reel/DhETzB9sRbb/"
+  "[23:49:12] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[23:49:12] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[23:49:12] Waiting until 2026-12-17T19:30:00-05:00 for 1 upcoming item(s)",
+  "[00:30:01] Posting 2026-12-17-bills-bears-countdown (story)",
+  "[00:30:11]   posted https://www.instagram.com/stories/716afterdark/4054497623554333295"
  ]
 }
