@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-22-christmas-eve-eve",
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ },
+ "lines": [
+  [
+   "hook",
+   "Buffalo! Tomorrow is Christmas Eve Eve. The crew is finally home. Here's the plan."
+  ],
+  [
+   "s1",
+   "Step one. Ice at Canalside. Open till nine. Yes, you will fall. Somebody's filming."
+  ],
+  [
+   "s2",
+   "Step two. The Holiday Market at Front Park. Free to get in, and it's the last day."
+  ],
+  [
+   "s3",
+   "Step three. Pick one bar. Not six. One. A bar crawl in December is just walking in the cold."
+  ],
+  [
+   "s4",
+   "Step four. Book the ride home before the first round. Every single time."
+  ],
+  [
+   "cta",
+   "Send this to the crew that's back in town. I'm Chip. This is 716 After Dark."
+  ]
+ ],
+ "pills": {
+  "hook": "CHRISTMAS EVE EVE",
+  "s1": "ICE AT CANALSIDE",
+  "s2": "HOLIDAY MARKET",
+  "s3": "PICK ONE BAR",
+  "s4": "THE RIDE HOME",
+  "cta": "716 AFTER DARK"
+ }
+}
