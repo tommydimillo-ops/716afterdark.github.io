@@ -1,0 +1,171 @@
+{
+ "sr": 24000,
+ "duration": 35.7115,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Rules! The Bills play on Christmas Day. Four thirty. In Denver. Here's how your family survives.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Rules!",
+     "start": 0.05,
+     "end": 0.7105833333333333
+    },
+    {
+     "text": "The Bills play on Christmas Day.",
+     "start": 1.0964899545199864,
+     "end": 2.5598232878533196
+    },
+    {
+     "text": "Four thirty.",
+     "start": 2.7830640482016955,
+     "end": 3.532355714868362
+    },
+    {
+     "text": "In Denver.",
+     "start": 3.9444304727115505,
+     "end": 4.60843047271155
+    },
+    {
+     "text": "Here's how your family survives.",
+     "start": 4.974225375644954,
+     "end": 6.347808708978287
+    }
+   ],
+   "end": 6.347808708978287
+  },
+  {
+   "key": "r1",
+   "text": "Rule one. The game is on Netflix. Find the password before kickoff. Not during.",
+   "start": 6.770822797340049,
+   "sentences": [
+    {
+     "text": "Rule one.",
+     "start": 6.770822797340049,
+     "end": 7.802197797340049
+    },
+    {
+     "text": "The game is on Netflix.",
+     "start": 8.191452910693055,
+     "end": 9.723827910693055
+    },
+    {
+     "text": "Find the password before kickoff.",
+     "start": 9.942611859082241,
+     "end": 11.402570192415574
+    },
+    {
+     "text": "Not during.",
+     "start": 11.642927107608665,
+     "end": 12.615427107608665
+    }
+   ],
+   "end": 12.615427107608665
+  },
+  {
+   "key": "r2",
+   "text": "Rule two. Dinner is before the game, or after the game. Never during third down.",
+   "start": 12.996576742917792,
+   "sentences": [
+    {
+     "text": "Rule two.",
+     "start": 12.996576742917792,
+     "end": 13.66786840958446
+    },
+    {
+     "text": "Dinner is before the game, or after the game.",
+     "start": 14.06256006427745,
+     "end": 16.316101730944116
+    },
+    {
+     "text": "Never during third down.",
+     "start": 16.535454791275697,
+     "end": 17.84278812460903
+    }
+   ],
+   "end": 17.84278812460903
+  },
+  {
+   "key": "r3",
+   "text": "Rule three. Grandma gets the good chair. She also gets the loudest opinion.",
+   "start": 18.228408017729915,
+   "sentences": [
+    {
+     "text": "Rule three.",
+     "start": 18.228408017729915,
+     "end": 18.90136635106325
+    },
+    {
+     "text": "Grandma gets the good chair.",
+     "start": 19.29532788619465,
+     "end": 20.609744552861315
+    },
+    {
+     "text": "She also gets the loudest opinion.",
+     "start": 20.865433454845572,
+     "end": 22.727933454845573
+    }
+   ],
+   "end": 22.727933454845573
+  },
+  {
+   "key": "r4",
+   "text": "Rule four. If you had the eggnog, you are not driving. Uber, Lyft, or the couch.",
+   "start": 23.116332819582144,
+   "sentences": [
+    {
+     "text": "Rule four.",
+     "start": 23.116332819582144,
+     "end": 23.769916152915478
+    },
+    {
+     "text": "If you had the eggnog, you are not driving.",
+     "start": 24.14777527008404,
+     "end": 26.188691936750708
+    },
+    {
+     "text": "Uber, Lyft, or the couch.",
+     "start": 26.434808731426177,
+     "end": 28.11226706475951
+    }
+   ],
+   "end": 28.11226706475951
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the family group chat. I'm Chip. This is 716 After Dark.",
+   "start": 28.5698746159259,
+   "sentences": [
+    {
+     "text": "Send this to the family group chat.",
+     "start": 28.5698746159259,
+     "end": 30.2456246159259
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 30.48932555745954,
+     "end": 31.183033890792874
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 31.574768328764936,
+     "end": 34.65197666209827
+    }
+   ],
+   "end": 34.65197666209827
+  }
+ ],
+ "pills": {
+  "hook": "BILLS ON CHRISTMAS",
+  "r1": "THE PASSWORD",
+  "r2": "DINNER TIME",
+  "r3": "GRANDMA'S CHAIR",
+  "r4": "THE EGGNOG RULE",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}

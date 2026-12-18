@@ -1,0 +1,181 @@
+{
+ "sr": 24000,
+ "duration": 37.87008333333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Buffalo! Tomorrow is Christmas Eve Eve. The crew is finally home. Here's the plan.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Buffalo!",
+     "start": 0.05,
+     "end": 0.65225
+    },
+    {
+     "text": "Tomorrow is Christmas Eve Eve.",
+     "start": 1.088079228848725,
+     "end": 2.8796625621820584
+    },
+    {
+     "text": "The crew is finally home.",
+     "start": 3.1146140900103707,
+     "end": 4.74373909001037
+    },
+    {
+     "text": "Here's the plan.",
+     "start": 4.962056838344457,
+     "end": 5.672015171677791
+    }
+   ],
+   "end": 5.672015171677791
+  },
+  {
+   "key": "s1",
+   "text": "Step one. Ice at Canalside. Open till nine. Yes, you will fall. Somebody's filming.",
+   "start": 6.119002212205061,
+   "sentences": [
+    {
+     "text": "Step one.",
+     "start": 6.119002212205061,
+     "end": 6.745002212205061
+    },
+    {
+     "text": "Ice at Canalside.",
+     "start": 7.1125326155602355,
+     "end": 8.30411594889357
+    },
+    {
+     "text": "Open till nine.",
+     "start": 8.710738989365838,
+     "end": 9.570363989365838
+    },
+    {
+     "text": "Yes, you will fall.",
+     "start": 10.003140314417285,
+     "end": 11.103848647750619
+    },
+    {
+     "text": "Somebody's filming.",
+     "start": 11.33015416043073,
+     "end": 12.351487493764063
+    }
+   ],
+   "end": 12.351487493764063
+  },
+  {
+   "key": "s2",
+   "text": "Step two. The Holiday Market at Front Park. Free to get in, and it's the last day.",
+   "start": 12.736707061393954,
+   "sentences": [
+    {
+     "text": "Step two.",
+     "start": 12.736707061393954,
+     "end": 13.448332061393954
+    },
+    {
+     "text": "The Holiday Market at Front Park.",
+     "start": 13.841785833503614,
+     "end": 15.461744166836947
+    },
+    {
+     "text": "Free to get in, and it's the last day.",
+     "start": 15.689295990843044,
+     "end": 18.07258765750971
+    }
+   ],
+   "end": 18.07258765750971
+  },
+  {
+   "key": "s3",
+   "text": "Step three. Pick one bar. Not six. One. A bar crawl in December is just walking in the cold.",
+   "start": 18.49687562682819,
+   "sentences": [
+    {
+     "text": "Step three.",
+     "start": 18.49687562682819,
+     "end": 19.422167293494855
+    },
+    {
+     "text": "Pick one bar.",
+     "start": 19.786896133981173,
+     "end": 20.665521133981173
+    },
+    {
+     "text": "Not six.",
+     "start": 21.07075742951662,
+     "end": 21.88575742951662
+    },
+    {
+     "text": "One.",
+     "start": 22.32155340557322,
+     "end": 22.77538673890655
+    },
+    {
+     "text": "A bar crawl in December is just walking in the cold.",
+     "start": 23.18583681216509,
+     "end": 25.606253478831757
+    }
+   ],
+   "end": 25.606253478831757
+  },
+  {
+   "key": "s4",
+   "text": "Step four. Book the ride home before the first round. Every single time.",
+   "start": 26.033225218806432,
+   "sentences": [
+    {
+     "text": "Step four.",
+     "start": 26.033225218806432,
+     "end": 26.8133918854731
+    },
+    {
+     "text": "Book the ride home before the first round.",
+     "start": 27.17834084933999,
+     "end": 28.958424182673323
+    },
+    {
+     "text": "Every single time.",
+     "start": 29.20253017096006,
+     "end": 30.693696837626728
+    }
+   ],
+   "end": 30.693696837626728
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the crew that's back in town. I'm Chip. This is 716 After Dark.",
+   "start": 31.07586233995147,
+   "sentences": [
+    {
+     "text": "Send this to the crew that's back in town.",
+     "start": 31.07586233995147,
+     "end": 32.77948733995147
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 33.00609926747744,
+     "end": 33.6472659341441
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 34.051799125979066,
+     "end": 36.8815074593124
+    }
+   ],
+   "end": 36.8815074593124
+  }
+ ],
+ "pills": {
+  "hook": "CHRISTMAS EVE EVE",
+  "s1": "ICE AT CANALSIDE",
+  "s2": "HOLIDAY MARKET",
+  "s3": "PICK ONE BAR",
+  "s4": "THE RIDE HOME",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
