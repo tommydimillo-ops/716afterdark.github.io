@@ -1,0 +1,9 @@
+{"id":"2026-12-29-nye-personas","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Okay! Which one are you on New Year's Eve in Buffalo?"],
+  ["p1","The planner. Tickets, dinner, backup dinner. There is a spreadsheet."],
+  ["p2","The no coat guy. It's December. In Buffalo. He says he's fine. He is not fine."],
+  ["p3","The early bird. Asleep by ten thirty. Wakes up, says happy new year, goes back to sleep."],
+  ["p4","The midnight crier. Loves everybody. Loves the bartender. Loves you."],
+  ["p5","The hero. Booked everybody's ride home before the first drink."],
+  ["cta","Tag your whole crew. Be the hero. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"WHICH ONE ARE YOU?","p1":"THE PLANNER","p2":"THE NO-COAT GUY","p3":"THE EARLY BIRD","p4":"THE MIDNIGHT CRIER","p5":"THE HERO","cta":"716 AFTER DARK"}}
