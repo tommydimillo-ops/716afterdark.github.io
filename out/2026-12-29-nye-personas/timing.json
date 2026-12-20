@@ -1,0 +1,190 @@
+{
+ "sr": 24000,
+ "duration": 34.94983333333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Which one are you on New Year's Eve in Buffalo?",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.6181666666666668
+    },
+    {
+     "text": "Which one are you on New Year's Eve in Buffalo?",
+     "start": 1.0539958955153919,
+     "end": 2.8214125621820587
+    }
+   ],
+   "end": 2.8214125621820587
+  },
+  {
+   "key": "p1",
+   "text": "The planner. Tickets, dinner, backup dinner. There is a spreadsheet.",
+   "start": 3.2325777358816055,
+   "sentences": [
+    {
+     "text": "The planner.",
+     "start": 3.2325777358816055,
+     "end": 3.850827735881605
+    },
+    {
+     "text": "Tickets, dinner, backup dinner.",
+     "start": 4.21469064977175,
+     "end": 6.205232316438417
+    },
+    {
+     "text": "There is a spreadsheet.",
+     "start": 6.460653482454,
+     "end": 7.465653482454
+    }
+   ],
+   "end": 7.465653482454
+  },
+  {
+   "key": "p2",
+   "text": "The no coat guy. It's December. In Buffalo. He says he's fine. He is not fine.",
+   "start": 7.851560405976933,
+   "sentences": [
+    {
+     "text": "The no coat guy.",
+     "start": 7.851560405976933,
+     "end": 8.716560405976933
+    },
+    {
+     "text": "It's December.",
+     "start": 8.960534230260293,
+     "end": 9.804409230260294
+    },
+    {
+     "text": "In Buffalo.",
+     "start": 10.237185555311742,
+     "end": 10.935935555311742
+    },
+    {
+     "text": "He says he's fine.",
+     "start": 11.313111409778594,
+     "end": 12.218736409778595
+    },
+    {
+     "text": "He is not fine.",
+     "start": 12.438861876995675,
+     "end": 13.244820210329008
+    }
+   ],
+   "end": 13.244820210329008
+  },
+  {
+   "key": "p3",
+   "text": "The early bird. Asleep by ten thirty. Wakes up, says happy new year, goes back to sleep.",
+   "start": 13.657946671044153,
+   "sentences": [
+    {
+     "text": "The early bird.",
+     "start": 13.657946671044153,
+     "end": 14.498155004377486
+    },
+    {
+     "text": "Asleep by ten thirty.",
+     "start": 14.877408044387648,
+     "end": 15.980449711054314
+    },
+    {
+     "text": "Wakes up, says happy new year, goes back to sleep.",
+     "start": 16.2228999792363,
+     "end": 18.72285831256963
+    }
+   ],
+   "end": 18.72285831256963
+  },
+  {
+   "key": "p4",
+   "text": "The midnight crier. Loves everybody. Loves the bartender. Loves you.",
+   "start": 19.105823595080267,
+   "sentences": [
+    {
+     "text": "The midnight crier.",
+     "start": 19.105823595080267,
+     "end": 20.157823595080266
+    },
+    {
+     "text": "Loves everybody.",
+     "start": 20.563059890615712,
+     "end": 21.375809890615713
+    },
+    {
+     "text": "Loves the bartender.",
+     "start": 21.811605866672313,
+     "end": 22.820730866672314
+    },
+    {
+     "text": "Loves you.",
+     "start": 23.23118093993085,
+     "end": 23.75947260659752
+    }
+   ],
+   "end": 23.75947260659752
+  },
+  {
+   "key": "p5",
+   "text": "The hero. Booked everybody's ride home before the first drink.",
+   "start": 24.186444346572195,
+   "sentences": [
+    {
+     "text": "The hero.",
+     "start": 24.186444346572195,
+     "end": 24.868319346572196
+    },
+    {
+     "text": "Booked everybody's ride home before the first drink.",
+     "start": 25.233268310439087,
+     "end": 27.202309977105752
+    }
+   ],
+   "end": 27.202309977105752
+  },
+  {
+   "key": "cta",
+   "text": "Tag your whole crew. Be the hero. I'm Chip. This is 716 After Dark.",
+   "start": 27.629495456607543,
+   "sentences": [
+    {
+     "text": "Tag your whole crew.",
+     "start": 27.629495456607543,
+     "end": 28.468370456607545
+    },
+    {
+     "text": "Be the hero.",
+     "start": 28.686750743650254,
+     "end": 29.85845907698359
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 30.2361456228602,
+     "end": 30.885978956193533
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 31.2905121480285,
+     "end": 33.96109548136184
+    }
+   ],
+   "end": 33.96109548136184
+  }
+ ],
+ "pills": {
+  "hook": "WHICH ONE ARE YOU?",
+  "p1": "THE PLANNER",
+  "p2": "THE NO-COAT GUY",
+  "p3": "THE EARLY BIRD",
+  "p4": "THE MIDNIGHT CRIER",
+  "p5": "THE HERO",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
