@@ -1,0 +1,171 @@
+{
+ "sr": 24000,
+ "duration": 32.49720833333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! Things you will hear at every Buffalo bar the weekend after Christmas.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.8687916666666667
+    },
+    {
+     "text": "Things you will hear at every Buffalo bar the weekend after Christmas.",
+     "start": 1.304620895515392,
+     "end": 4.285412562182058
+    }
+   ],
+   "end": 4.285412562182058
+  },
+  {
+   "key": "t1",
+   "text": "Number one. Wait, you're home too? Yes. Everyone is home. That's the whole point.",
+   "start": 4.696577735881605,
+   "sentences": [
+    {
+     "text": "Number one.",
+     "start": 4.696577735881605,
+     "end": 5.316077735881605
+    },
+    {
+     "text": "Wait, you're home too?",
+     "start": 5.67994064977175,
+     "end": 6.982482316438417
+    },
+    {
+     "text": "Yes.",
+     "start": 7.3443289682938255,
+     "end": 7.738203968293826
+    },
+    {
+     "text": "Everyone is home.",
+     "start": 8.105734371649001,
+     "end": 9.108026038315668
+    },
+    {
+     "text": "That's the whole point.",
+     "start": 9.514649078787937,
+     "end": 10.487690745454604
+    }
+   ],
+   "end": 10.487690745454604
+  },
+  {
+   "key": "t2",
+   "text": "Number two. What'd you get? Followed by a full sweater fashion show.",
+   "start": 10.942105886758624,
+   "sentences": [
+    {
+     "text": "Number two.",
+     "start": 10.942105886758624,
+     "end": 12.21564755342529
+    },
+    {
+     "text": "What'd you get?",
+     "start": 12.592823407892142,
+     "end": 13.174448407892143
+    },
+    {
+     "text": "Followed by a full sweater fashion show.",
+     "start": 13.541324186587277,
+     "end": 15.24665751992061
+    }
+   ],
+   "end": 15.24665751992061
+  },
+  {
+   "key": "t3",
+   "text": "Number three. I'm not drinking till New Year's. Said while holding a drink.",
+   "start": 15.659783980635755,
+   "sentences": [
+    {
+     "text": "Number three.",
+     "start": 15.659783980635755,
+     "end": 16.463533980635756
+    },
+    {
+     "text": "I'm not drinking till New Year's.",
+     "start": 16.84278702064592,
+     "end": 18.25962035397925
+    },
+    {
+     "text": "Said while holding a drink.",
+     "start": 18.502070622161238,
+     "end": 19.567570622161238
+    }
+   ],
+   "end": 19.567570622161238
+  },
+  {
+   "key": "t4",
+   "text": "Number four. We should do this more often. You won't. But it's nice.",
+   "start": 19.950535904671874,
+   "sentences": [
+    {
+     "text": "Number four.",
+     "start": 19.950535904671874,
+     "end": 20.835244238005206
+    },
+    {
+     "text": "We should do this more often.",
+     "start": 21.24048053354065,
+     "end": 22.363313866873984
+    },
+    {
+     "text": "You won't.",
+     "start": 22.624791452507942,
+     "end": 23.207374785841274
+    },
+    {
+     "text": "But it's nice.",
+     "start": 23.617824859099812,
+     "end": 24.497408192433145
+    }
+   ],
+   "end": 24.497408192433145
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend who's home this week. Grab an Uber home. I'm Chip. This is 716 After Dark.",
+   "start": 24.92437993240782,
+   "sentences": [
+    {
+     "text": "Send this to the friend who's home this week.",
+     "start": 24.92437993240782,
+     "end": 26.50850493240782
+    },
+    {
+     "text": "Grab an Uber home.",
+     "start": 26.727474310727956,
+     "end": 27.552265977394622
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 27.79637196568136,
+     "end": 28.453538632348025
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 28.817505777419207,
+     "end": 31.50108911075254
+    }
+   ],
+   "end": 31.50108911075254
+  }
+ ],
+ "pills": {
+  "hook": "YOU WILL HEAR...",
+  "t1": "YOU'RE HOME TOO?",
+  "t2": "WHAT'D YOU GET?",
+  "t3": "NOT DRINKING...",
+  "t4": "DO THIS MORE",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
