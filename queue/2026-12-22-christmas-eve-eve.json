@@ -9,7 +9,8 @@
    "kind": "video"
   }
  ],
- "status": "queued",
- "attempts": 1,
- "error": "media/2026-12-22-christmas-eve-eve/1.mp4 processing ERROR: Error: Media upload has failed with error code 2207082"
+ "status": "posting",
+ "attempts": 2,
+ "error": "media/2026-12-22-christmas-eve-eve/1.mp4 processing ERROR: Error: Media upload has failed with error code 2207082",
+ "posting_since": "2026-12-22T23:09:38.573977+00:00"
 }
