@@ -9,8 +9,10 @@
    "kind": "video"
   }
  ],
- "status": "posting",
+ "status": "posted",
  "attempts": 2,
- "error": "media/2026-12-22-christmas-eve-eve/1.mp4 processing ERROR: Error: Media upload has failed with error code 2207082",
- "posting_since": "2026-12-22T23:09:38.573977+00:00"
+ "error": "",
+ "ig_media_id": "18153112765575268",
+ "permalink": "https://www.instagram.com/reel/DhRMzxLSNoR/",
+ "posted_at": "2026-12-22T23:10:09.973824+00:00"
 }
