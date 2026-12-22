@@ -1,12 +1,9 @@
 {
- "at": "2026-12-22T20:00:24.393989+00:00",
- "posted": 1,
+ "at": "2026-12-22T21:28:57.406708+00:00",
+ "posted": 0,
  "failed": 0,
  "log": [
-  "[19:09:24] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[19:09:24] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
-  "[19:09:24] Waiting until 2026-12-22T15:00:00-05:00 for 1 upcoming item(s)",
-  "[20:00:02] Posting 2026-12-22-chips-tip-everyones-home (story)",
-  "[20:00:22]   posted https://www.instagram.com/stories/716afterdark/4057985614427946373"
+  "[21:28:56] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[21:28:56] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself"
  ]
 }
