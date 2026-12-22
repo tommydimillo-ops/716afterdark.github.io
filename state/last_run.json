@@ -1,13 +1,11 @@
 {
- "at": "2026-12-22T23:01:50.916867+00:00",
- "posted": 0,
+ "at": "2026-12-22T23:10:11.569709+00:00",
+ "posted": 1,
  "failed": 0,
  "log": [
-  "[22:09:28] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[22:09:28] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
-  "[22:09:29] Waiting until 2026-12-22T18:00:00-05:00 for 1 upcoming item(s)",
-  "[23:00:01] Posting 2026-12-22-christmas-eve-eve (reel)",
-  "[23:00:35]   resumable upload failed (video upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}); trying public URL",
-  "[23:01:49]   error: media/2026-12-22-christmas-eve-eve/1.mp4 processing ERROR: Error: Media upload has failed with error code 2207082"
+  "[23:09:38] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[23:09:38] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
+  "[23:09:39] Posting 2026-12-22-christmas-eve-eve (reel)",
+  "[23:10:09]   posted https://www.instagram.com/reel/DhRMzxLSNoR/"
  ]
 }
