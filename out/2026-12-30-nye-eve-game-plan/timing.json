@@ -1,0 +1,166 @@
+{
+ "sr": 24000,
+ "duration": 36.605875,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! New Year's Eve is tomorrow. Still no plan? I got you.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.49533333333333335
+    },
+    {
+     "text": "New Year's Eve is tomorrow.",
+     "start": 0.9311625621820585,
+     "end": 2.256329228848725
+    },
+    {
+     "text": "Still no plan?",
+     "start": 2.491280756677037,
+     "end": 3.470155756677037
+    },
+    {
+     "text": "I got you.",
+     "start": 3.834018670567182,
+     "end": 4.389685337233849
+    }
+   ],
+   "end": 4.389685337233849
+  },
+  {
+   "key": "s1",
+   "text": "Step one. Pick your lane. Open bar at RiverWorks or Big Ditch, from eight. Silent disco at Iron Works, from nine.",
+   "start": 4.8366723777611185,
+   "sentences": [
+    {
+     "text": "Step one.",
+     "start": 4.8366723777611185,
+     "end": 5.6899223777611185
+    },
+    {
+     "text": "Pick your lane.",
+     "start": 6.057452781116293,
+     "end": 6.929869447782959
+    },
+    {
+     "text": "Open bar at RiverWorks or Big Ditch, from eight.",
+     "start": 7.336492488255228,
+     "end": 10.092450821588562
+    },
+    {
+     "text": "Silent disco at Iron Works, from nine.",
+     "start": 10.352116616619432,
+     "end": 12.820991616619432
+    }
+   ],
+   "end": 12.820991616619432
+  },
+  {
+   "key": "s2",
+   "text": "Step two. Midnight. The ball drops at the Electric Tower downtown, with fireworks.",
+   "start": 13.217026263809627,
+   "sentences": [
+    {
+     "text": "Step two.",
+     "start": 13.217026263809627,
+     "end": 13.893567930476294
+    },
+    {
+     "text": "Midnight.",
+     "start": 14.260443709171428,
+     "end": 14.808193709171428
+    },
+    {
+     "text": "The ball drops at the Electric Tower downtown, with fireworks.",
+     "start": 15.20164748128109,
+     "end": 18.087439147947755
+    }
+   ],
+   "end": 18.087439147947755
+  },
+  {
+   "key": "s3",
+   "text": "Step three. Those parties are ticketed and twenty one plus. Check the venue page tonight, not tomorrow.",
+   "start": 18.485654839958425,
+   "sentences": [
+    {
+     "text": "Step three.",
+     "start": 18.485654839958425,
+     "end": 19.20036317329176
+    },
+    {
+     "text": "Those parties are ticketed and twenty one plus.",
+     "start": 19.60444695359507,
+     "end": 22.16394695359507
+    },
+    {
+     "text": "Check the venue page tonight, not tomorrow.",
+     "start": 22.38278425788686,
+     "end": 24.434492591220195
+    }
+   ],
+   "end": 24.434492591220195
+  },
+  {
+   "key": "s4",
+   "text": "Step four. Book the ride home now. Not at twelve oh one.",
+   "start": 24.859990701532414,
+   "sentences": [
+    {
+     "text": "Step four.",
+     "start": 24.859990701532414,
+     "end": 25.543949034865747
+    },
+    {
+     "text": "Book the ride home now.",
+     "start": 25.979745010922347,
+     "end": 27.069870010922347
+    },
+    {
+     "text": "Not at twelve oh one.",
+     "start": 27.316140054877472,
+     "end": 28.620390054877472
+    }
+   ],
+   "end": 28.620390054877472
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend still saying we'll figure it out. I'm Chip. This is 716 After Dark.",
+   "start": 29.047361794852147,
+   "sentences": [
+    {
+     "text": "Send this to the friend still saying we'll figure it out.",
+     "start": 29.047361794852147,
+     "end": 31.745778461518814
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 31.96474783983895,
+     "end": 32.53441450650562
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 32.94125782031685,
+     "end": 35.62417448698351
+    }
+   ],
+   "end": 35.62417448698351
+  }
+ ],
+ "pills": {
+  "hook": "NYE IS TOMORROW",
+  "s1": "PICK YOUR LANE",
+  "s2": "MIDNIGHT BALL DROP",
+  "s3": "CHECK TICKETS TONIGHT",
+  "s4": "BOOK THE RIDE NOW",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
