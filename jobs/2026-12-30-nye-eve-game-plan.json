@@ -1,0 +1,8 @@
+{"id":"2026-12-30-nye-eve-game-plan","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Listen! New Year's Eve is tomorrow. Still no plan? I got you."],
+  ["s1","Step one. Pick your lane. Open bar at RiverWorks or Big Ditch, from eight. Silent disco at Iron Works, from nine."],
+  ["s2","Step two. Midnight. The ball drops at the Electric Tower downtown, with fireworks."],
+  ["s3","Step three. Those parties are ticketed and twenty one plus. Check the venue page tonight, not tomorrow."],
+  ["s4","Step four. Book the ride home now. Not at twelve oh one."],
+  ["cta","Send this to the friend still saying we'll figure it out. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"NYE IS TOMORROW","s1":"PICK YOUR LANE","s2":"MIDNIGHT BALL DROP","s3":"CHECK TICKETS TONIGHT","s4":"BOOK THE RIDE NOW","cta":"716 AFTER DARK"}}
