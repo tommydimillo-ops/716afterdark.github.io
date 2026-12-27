@@ -1,0 +1,156 @@
+{
+ "sr": 24000,
+ "duration": 33.83345833333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Buffalo New Year's hot takes. Don't come for me.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.3085
+    },
+    {
+     "text": "Buffalo New Year's hot takes.",
+     "start": 0.7443292288487251,
+     "end": 2.3157875621820585
+    },
+    {
+     "text": "Don't come for me.",
+     "start": 2.550739090010371,
+     "end": 3.440572423343704
+    }
+   ],
+   "end": 3.440572423343704
+  },
+  {
+   "key": "t1",
+   "text": "Hot take one. The best part of New Year's Eve is getting ready with the group chat. Not midnight.",
+   "start": 3.8226284829283563,
+   "sentences": [
+    {
+     "text": "Hot take one.",
+     "start": 3.8226284829283563,
+     "end": 4.51596181626169
+    },
+    {
+     "text": "The best part of New Year's Eve is getting ready with the group chat.",
+     "start": 4.941663759620995,
+     "end": 7.374622092954327
+    },
+    {
+     "text": "Not midnight.",
+     "start": 7.595140334967432,
+     "end": 8.569432001634098
+    }
+   ],
+   "end": 8.569432001634098
+  },
+  {
+   "key": "t2",
+   "text": "Hot take two. It's Buffalo in December. Wear the big coat. The outfit can survive.",
+   "start": 8.99638619412998,
+   "sentences": [
+    {
+     "text": "Hot take two.",
+     "start": 8.99638619412998,
+     "end": 9.920969527463313
+    },
+    {
+     "text": "It's Buffalo in December.",
+     "start": 10.353745852514761,
+     "end": 11.77224585251476
+    },
+    {
+     "text": "Wear the big coat.",
+     "start": 11.998551365194873,
+     "end": 12.875759698528206
+    },
+    {
+     "text": "The outfit can survive.",
+     "start": 13.095885165745287,
+     "end": 14.536510165745288
+    }
+   ],
+   "end": 14.536510165745288
+  },
+  {
+   "key": "t3",
+   "text": "Hot take three. Splitting the ride home is the most romantic thing you can do at midnight.",
+   "start": 14.949636626460432,
+   "sentences": [
+    {
+     "text": "Hot take three.",
+     "start": 14.949636626460432,
+     "end": 15.881011626460431
+    },
+    {
+     "text": "Splitting the ride home is the most romantic thing you can do at midnight.",
+     "start": 16.260264666470594,
+     "end": 19.227014666470595
+    }
+   ],
+   "end": 19.227014666470595
+  },
+  {
+   "key": "t4",
+   "text": "Hot take four. Resolutions start January second. January first is for wings, water and the couch.",
+   "start": 19.651302635789072,
+   "sentences": [
+    {
+     "text": "Hot take four.",
+     "start": 19.651302635789072,
+     "end": 21.190219302455738
+    },
+    {
+     "text": "Resolutions start January second.",
+     "start": 21.554948142942056,
+     "end": 23.414739809608722
+    },
+    {
+     "text": "January first is for wings, water and the couch.",
+     "start": 23.65788158692999,
+     "end": 26.371423253596657
+    }
+   ],
+   "end": 26.371423253596657
+  },
+  {
+   "key": "cta",
+   "text": "Agree, or fight me in the comments. I'm Chip. This is 716 After Dark.",
+   "start": 26.829009028456085,
+   "sentences": [
+    {
+     "text": "Agree, or fight me in the comments.",
+     "start": 26.829009028456085,
+     "end": 28.645217361789417
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 28.89148740574454,
+     "end": 29.51798740574454
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 29.924627158101373,
+     "end": 32.850627158101375
+    }
+   ],
+   "end": 32.850627158101375
+  }
+ ],
+ "pills": {
+  "hook": "NYE HOT TAKES",
+  "t1": "GETTING READY WINS",
+  "t2": "WEAR THE BIG COAT",
+  "t3": "SPLIT THE RIDE HOME",
+  "t4": "RESOLUTIONS: JAN 2",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
