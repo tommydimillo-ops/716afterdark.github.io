@@ -1,12 +1,9 @@
 {
- "at": "2026-12-27T19:30:23.829531+00:00",
- "posted": 1,
+ "at": "2026-12-27T19:30:38.865213+00:00",
+ "posted": 0,
  "failed": 0,
  "log": [
-  "[19:09:31] Logged in as @716afterdark (17841434504160209), token from stored",
-  "[19:09:31] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself",
-  "[19:09:32] Waiting until 2026-12-27T14:30:00-05:00 for 1 upcoming item(s)",
-  "[19:30:01] Posting 2026-12-27-nye-4-days-countdown (story)",
-  "[19:30:22]   posted https://www.instagram.com/stories/716afterdark/4061594385619184708"
+  "[19:30:38] Logged in as @716afterdark (17841434504160209), token from stored",
+  "[19:30:38] META_APP_ID / META_APP_SECRET secrets not set: token can't renew itself"
  ]
 }
