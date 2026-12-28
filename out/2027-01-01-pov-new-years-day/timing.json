@@ -1,0 +1,185 @@
+{
+ "sr": 24000,
+ "duration": 36.14275,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! P.O.V. It's New Year's Day in Buffalo.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 1.0769583333333335
+    },
+    {
+     "text": "P.O.V.",
+     "start": 1.5127875621820586,
+     "end": 2.213370895515392
+    },
+    {
+     "text": "It's New Year's Day in Buffalo.",
+     "start": 2.6049567752292457,
+     "end": 4.118581775229246
+    }
+   ],
+   "end": 4.118581775229246
+  },
+  {
+   "key": "t1",
+   "text": "You wake up at noon. Phone at four percent. The group chat has two hundred messages.",
+   "start": 4.500637834813898,
+   "sentences": [
+    {
+     "text": "You wake up at noon.",
+     "start": 4.500637834813898,
+     "end": 5.383554501480565
+    },
+    {
+     "text": "Phone at four percent.",
+     "start": 5.6389756674961475,
+     "end": 6.941184000829481
+    },
+    {
+     "text": "The group chat has two hundred messages.",
+     "start": 7.161702242842586,
+     "end": 9.326952242842586
+    }
+   ],
+   "end": 9.326952242842586
+  },
+  {
+   "key": "t2",
+   "text": "Somebody posted the midnight video. You're mid sentence. And wearing a stranger's hat.",
+   "start": 9.753906435338468,
+   "sentences": [
+    {
+     "text": "Somebody posted the midnight video.",
+     "start": 9.753906435338468,
+     "end": 11.5713647686718
+    },
+    {
+     "text": "You're mid sentence.",
+     "start": 11.83103056370267,
+     "end": 13.08215556370267
+    },
+    {
+     "text": "And wearing a stranger's hat.",
+     "start": 13.459331418169523,
+     "end": 14.848789751502856
+    }
+   ],
+   "end": 14.848789751502856
+  },
+  {
+   "key": "t3",
+   "text": "Breakfast is leftover wings. Cold. Straight from the fridge. Zero regrets.",
+   "start": 15.234009319132747,
+   "sentences": [
+    {
+     "text": "Breakfast is leftover wings.",
+     "start": 15.234009319132747,
+     "end": 16.661342652466082
+    },
+    {
+     "text": "Cold.",
+     "start": 16.89741491573188,
+     "end": 17.37766491573188
+    },
+    {
+     "text": "Straight from the fridge.",
+     "start": 17.756917955742043,
+     "end": 19.06145962240871
+    },
+    {
+     "text": "Zero regrets.",
+     "start": 19.303909890590695,
+     "end": 20.423034890590696
+    }
+   ],
+   "end": 20.423034890590696
+  },
+  {
+   "key": "t4",
+   "text": "Your friend announces dry January. Respect. We'll see how that goes.",
+   "start": 20.80600017310133,
+   "sentences": [
+    {
+     "text": "Your friend announces dry January.",
+     "start": 20.80600017310133,
+     "end": 22.871916839767998
+    },
+    {
+     "text": "Respect.",
+     "start": 23.115058617089264,
+     "end": 23.714933617089265
+    },
+    {
+     "text": "We'll see how that goes.",
+     "start": 24.150729593145865,
+     "end": 25.1326879264792
+    }
+   ],
+   "end": 25.1326879264792
+  },
+  {
+   "key": "t5",
+   "text": "But you got home safe. You took the Uber. Best decision of the year so far.",
+   "start": 25.563660503400666,
+   "sentences": [
+    {
+     "text": "But you got home safe.",
+     "start": 25.563660503400666,
+     "end": 26.633243836734
+    },
+    {
+     "text": "You took the Uber.",
+     "start": 26.8772276881481,
+     "end": 27.8229776881481
+    },
+    {
+     "text": "Best decision of the year so far.",
+     "start": 28.041947066468236,
+     "end": 29.744822066468235
+    }
+   ],
+   "end": 29.744822066468235
+  },
+  {
+   "key": "cta",
+   "text": "Tag who you rang it in with. I'm Chip. This is 716 After Dark.",
+   "start": 30.172007545970025,
+   "sentences": [
+    {
+     "text": "Tag who you rang it in with.",
+     "start": 30.172007545970025,
+     "end": 31.343257545970026
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 31.561637833012735,
+     "end": 32.11901283301273
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 32.496699378889346,
+     "end": 35.118366045556016
+    }
+   ],
+   "end": 35.118366045556016
+  }
+ ],
+ "pills": {
+  "hook": "POV: JAN 1 IN BUFFALO",
+  "t1": "PHONE AT 4%",
+  "t2": "WHOSE HAT IS THIS?",
+  "t3": "COLD WINGS BREAKFAST",
+  "t4": "DRY JANUARY?",
+  "t5": "UBER HOME = WIN",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
