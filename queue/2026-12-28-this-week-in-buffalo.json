@@ -25,5 +25,7 @@
    "kind": "image"
   }
  ],
- "status": "queued"
+ "status": "posting",
+ "attempts": 1,
+ "posting_since": "2026-12-28T16:57:00.127297+00:00"
 }
