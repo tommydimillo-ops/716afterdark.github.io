@@ -1,0 +1,9 @@
+{"id":"2027-01-01-pov-new-years-day","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Okay! P.O.V. It's New Year's Day in Buffalo."],
+  ["t1","You wake up at noon. Phone at four percent. The group chat has two hundred messages."],
+  ["t2","Somebody posted the midnight video. You're mid sentence. And wearing a stranger's hat."],
+  ["t3","Breakfast is leftover wings. Cold. Straight from the fridge. Zero regrets."],
+  ["t4","Your friend announces dry January. Respect. We'll see how that goes."],
+  ["t5","But you got home safe. You took the Uber. Best decision of the year so far."],
+  ["cta","Tag who you rang it in with. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"POV: JAN 1 IN BUFFALO","t1":"PHONE AT 4%","t2":"WHOSE HAT IS THIS?","t3":"COLD WINGS BREAKFAST","t4":"DRY JANUARY?","t5":"UBER HOME = WIN","cta":"716 AFTER DARK"}}
