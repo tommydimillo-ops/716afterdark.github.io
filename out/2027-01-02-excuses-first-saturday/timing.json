@@ -1,0 +1,210 @@
+{
+ "sr": 24000,
+ "duration": 39.55575,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Stop! I'm rating your excuses for staying in this Saturday.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Stop!",
+     "start": 0.05,
+     "end": 0.496375
+    },
+    {
+     "text": "I'm rating your excuses for staying in this Saturday.",
+     "start": 0.9322042288487251,
+     "end": 3.162995895515392
+    }
+   ],
+   "end": 3.162995895515392
+  },
+  {
+   "key": "t1",
+   "text": "It's too cold. Two out of ten. You live in Buffalo. You own a parka. Wear the parka.",
+   "start": 3.574161069214939,
+   "sentences": [
+    {
+     "text": "It's too cold.",
+     "start": 3.574161069214939,
+     "end": 4.367244402548272
+    },
+    {
+     "text": "Two out of ten.",
+     "start": 4.731107316438417,
+     "end": 5.732523983105084
+    },
+    {
+     "text": "You live in Buffalo.",
+     "start": 5.987945149120667,
+     "end": 7.108403482454
+    },
+    {
+     "text": "You own a parka.",
+     "start": 7.328921724467105,
+     "end": 8.234463391133772
+    },
+    {
+     "text": "Wear the parka.",
+     "start": 8.478437215417133,
+     "end": 9.263645548750466
+    }
+   ],
+   "end": 9.263645548750466
+  },
+  {
+   "key": "t2",
+   "text": "I'm doing dry January. Seven out of ten. Respect. But mocktails exist. Come anyway.",
+   "start": 9.718060690054486,
+   "sentences": [
+    {
+     "text": "I'm doing dry January.",
+     "start": 9.718060690054486,
+     "end": 10.90664402338782
+    },
+    {
+     "text": "Seven out of ten.",
+     "start": 11.132949536067931,
+     "end": 12.097616202734597
+    },
+    {
+     "text": "Respect.",
+     "start": 12.317741669951678,
+     "end": 12.825741669951679
+    },
+    {
+     "text": "But mocktails exist.",
+     "start": 13.21919544206134,
+     "end": 14.641903775394672
+    },
+    {
+     "text": "Come anyway.",
+     "start": 15.021156815404835,
+     "end": 15.825198482071501
+    }
+   ],
+   "end": 15.825198482071501
+  },
+  {
+   "key": "t3",
+   "text": "I'm still recovering from New Year's. Eight out of ten. Honestly? Valid.",
+   "start": 16.249486451389977,
+   "sentences": [
+    {
+     "text": "I'm still recovering from New Year's.",
+     "start": 16.249486451389977,
+     "end": 17.930778118056644
+    },
+    {
+     "text": "Eight out of ten.",
+     "start": 18.149615422348436,
+     "end": 19.392365422348437
+    },
+    {
+     "text": "Honestly?",
+     "start": 19.635507199669703,
+     "end": 20.300340533003038
+    },
+    {
+     "text": "Valid.",
+     "start": 20.736136509059637,
+     "end": 21.172719842392972
+    }
+   ],
+   "end": 21.172719842392972
+  },
+  {
+   "key": "t4",
+   "text": "I spent all my money in December. Five out of ten. Split an app. Cheap night, still a night.",
+   "start": 21.603692419314438,
+   "sentences": [
+    {
+     "text": "I spent all my money in December.",
+     "start": 21.603692419314438,
+     "end": 23.08215075264777
+    },
+    {
+     "text": "Five out of ten.",
+     "start": 23.32613460406187,
+     "end": 24.37138460406187
+    },
+    {
+     "text": "Split an app.",
+     "start": 24.590353982382005,
+     "end": 25.280478982382004
+    },
+    {
+     "text": "Cheap night, still a night.",
+     "start": 25.687322296193233,
+     "end": 27.234947296193234
+    }
+   ],
+   "end": 27.234947296193234
+  },
+  {
+   "key": "t5",
+   "text": "Nobody else is going. Zero out of ten. Be the one who goes. They'll follow.",
+   "start": 27.617112798517976,
+   "sentences": [
+    {
+     "text": "Nobody else is going.",
+     "start": 27.617112798517976,
+     "end": 28.829987798517976
+    },
+    {
+     "text": "Zero out of ten.",
+     "start": 29.05659972604394,
+     "end": 30.158849726043943
+    },
+    {
+     "text": "Be the one who goes.",
+     "start": 30.401569641144924,
+     "end": 31.36490297447826
+    },
+    {
+     "text": "They'll follow.",
+     "start": 31.587295365667455,
+     "end": 32.176128699000785
+    }
+   ],
+   "end": 32.176128699000785
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend with the worst excuse. I'm Chip. This is 716 After Dark.",
+   "start": 32.58933637866079,
+   "sentences": [
+    {
+     "text": "Send this to the friend with the worst excuse.",
+     "start": 32.58933637866079,
+     "end": 34.60979471199412
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 34.85174763449966,
+     "end": 35.50203930116633
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 35.90771239633806,
+     "end": 38.53125406300473
+    }
+   ],
+   "end": 38.53125406300473
+  }
+ ],
+ "pills": {
+  "hook": "RATING YOUR EXCUSES",
+  "t1": "TOO COLD? 2/10",
+  "t2": "DRY JANUARY? 7/10",
+  "t3": "STILL RECOVERING? 8/10",
+  "t4": "BROKE FROM DEC? 5/10",
+  "t5": "NOBODY'S GOING? 0/10",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
