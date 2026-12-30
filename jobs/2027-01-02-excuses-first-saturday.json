@@ -1,0 +1,9 @@
+{"id":"2027-01-02-excuses-first-saturday","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Stop! I'm rating your excuses for staying in this Saturday."],
+  ["t1","It's too cold. Two out of ten. You live in Buffalo. You own a parka. Wear the parka."],
+  ["t2","I'm doing dry January. Seven out of ten. Respect. But mocktails exist. Come anyway."],
+  ["t3","I'm still recovering from New Year's. Eight out of ten. Honestly? Valid."],
+  ["t4","I spent all my money in December. Five out of ten. Split an app. Cheap night, still a night."],
+  ["t5","Nobody else is going. Zero out of ten. Be the one who goes. They'll follow."],
+  ["cta","Send this to the friend with the worst excuse. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"RATING YOUR EXCUSES","t1":"TOO COLD? 2/10","t2":"DRY JANUARY? 7/10","t3":"STILL RECOVERING? 8/10","t4":"BROKE FROM DEC? 5/10","t5":"NOBODY'S GOING? 0/10","cta":"716 AFTER DARK"}}
