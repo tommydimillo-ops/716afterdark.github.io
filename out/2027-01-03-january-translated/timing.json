@@ -1,0 +1,160 @@
+{
+ "sr": 24000,
+ "duration": 34.415875,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Listen! Buffalo people in January, translated.",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Listen!",
+     "start": 0.05,
+     "end": 0.9360833333333334
+    },
+    {
+     "text": "Buffalo people in January, translated.",
+     "start": 1.3719125621820585,
+     "end": 3.574787562182059
+    }
+   ],
+   "end": 3.574787562182059
+  },
+  {
+   "key": "t1",
+   "text": "It's not that bad out. Translation: it is nineteen degrees and I'm wearing a hoodie.",
+   "start": 3.9859527358816056,
+   "sentences": [
+    {
+     "text": "It's not that bad out.",
+     "start": 3.9859527358816056,
+     "end": 5.006161069214939
+    },
+    {
+     "text": "Translation: it is nineteen degrees and I'm wearing a hoodie.",
+     "start": 5.224478817549026,
+     "end": 8.217353817549027
+    }
+   ],
+   "end": 8.217353817549027
+  },
+  {
+   "key": "t2",
+   "text": "We'll see how the roads are. Translation: I'm not coming.",
+   "start": 8.664340858076297,
+   "sentences": [
+    {
+     "text": "We'll see how the roads are.",
+     "start": 8.664340858076297,
+     "end": 9.829382524742964
+    },
+    {
+     "text": "Translation: I'm not coming.",
+     "start": 10.04990076675607,
+     "end": 11.798067433422736
+    }
+   ],
+   "end": 11.798067433422736
+  },
+  {
+   "key": "t3",
+   "text": "I'll just have one. Translation: we're staying till close. Somebody open the Uber app.",
+   "start": 12.225021625918618,
+   "sentences": [
+    {
+     "text": "I'll just have one.",
+     "start": 12.225021625918618,
+     "end": 13.095771625918617
+    },
+    {
+     "text": "Translation: we're staying till close.",
+     "start": 13.355437420949487,
+     "end": 15.120395754282821
+    },
+    {
+     "text": "Somebody open the Uber app.",
+     "start": 15.346701266962933,
+     "end": 16.7201179336296
+    }
+   ],
+   "end": 16.7201179336296
+  },
+  {
+   "key": "t4",
+   "text": "Lake effect is coming. Translation: perfect excuse to cancel. Text the group chat anyway.",
+   "start": 17.105337501259488,
+   "sentences": [
+    {
+     "text": "Lake effect is coming.",
+     "start": 17.105337501259488,
+     "end": 18.327379167926154
+    },
+    {
+     "text": "Translation: perfect excuse to cancel.",
+     "start": 18.56345143119195,
+     "end": 20.643409764525284
+    },
+    {
+     "text": "Text the group chat anyway.",
+     "start": 20.87096158853138,
+     "end": 22.222003255198047
+    }
+   ],
+   "end": 22.222003255198047
+  },
+  {
+   "key": "t5",
+   "text": "Go Bills. Translation: hello, goodbye, I love you, and I'm sorry.",
+   "start": 22.646291224516524,
+   "sentences": [
+    {
+     "text": "Go Bills.",
+     "start": 22.646291224516524,
+     "end": 23.53333289118319
+    },
+    {
+     "text": "Translation: hello, goodbye, I love you, and I'm sorry.",
+     "start": 23.898061731669507,
+     "end": 26.294561731669507
+    }
+   ],
+   "end": 26.294561731669507
+  },
+  {
+   "key": "cta",
+   "text": "Send this to the friend who says it's not that bad out. I'm Chip. This is 716 After Dark.",
+   "start": 26.720059841981726,
+   "sentences": [
+    {
+     "text": "Send this to the friend who says it's not that bad out.",
+     "start": 26.720059841981726,
+     "end": 29.08635150864839
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 29.34782909428235,
+     "end": 29.87453742761568
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 30.28498750087422,
+     "end": 33.38936250087422
+    }
+   ],
+   "end": 33.38936250087422
+  }
+ ],
+ "pills": {
+  "hook": "JANUARY, TRANSLATED",
+  "t1": "NOT THAT BAD OUT?",
+  "t2": "SEE HOW THE ROADS ARE",
+  "t3": "JUST HAVE ONE?",
+  "t4": "LAKE EFFECT COMING",
+  "t5": "GO BILLS = EVERYTHING",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
