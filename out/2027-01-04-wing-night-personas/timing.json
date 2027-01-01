@@ -1,0 +1,165 @@
+{
+ "sr": 24000,
+ "duration": 30.755458333333333,
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Okay! Which one are you at wing night?",
+   "start": 0.05,
+   "sentences": [
+    {
+     "text": "Okay!",
+     "start": 0.05,
+     "end": 0.688875
+    },
+    {
+     "text": "Which one are you at wing night?",
+     "start": 1.1247042288487252,
+     "end": 2.272204228848725
+    }
+   ],
+   "end": 2.272204228848725
+  },
+  {
+   "key": "t1",
+   "text": "The ranch loyalist. Blue cheese is not welcome at this table. Do not bring it up.",
+   "start": 2.683369402548272,
+   "sentences": [
+    {
+     "text": "The ranch loyalist.",
+     "start": 2.683369402548272,
+     "end": 3.619577735881605
+    },
+    {
+     "text": "Blue cheese is not welcome at this table.",
+     "start": 3.98344064977175,
+     "end": 5.94844064977175
+    },
+    {
+     "text": "Do not bring it up.",
+     "start": 6.203861815787333,
+     "end": 7.108028482453999
+    }
+   ],
+   "end": 7.108028482453999
+  },
+  {
+   "key": "t2",
+   "text": "The flat truther. Drums? Never heard of them.",
+   "start": 7.4939354059769325,
+   "sentences": [
+    {
+     "text": "The flat truther.",
+     "start": 7.4939354059769325,
+     "end": 8.349810405976932
+    },
+    {
+     "text": "Drums?",
+     "start": 8.7564334464492,
+     "end": 9.419516779782533
+    },
+    {
+     "text": "Never heard of them.",
+     "start": 9.852293104833981,
+     "end": 10.643501438167315
+    }
+   ],
+   "end": 10.643501438167315
+  },
+  {
+   "key": "t3",
+   "text": "The hero. Orders extra hot, sweats through the whole game, says it's fine.",
+   "start": 11.03953608535751,
+   "sentences": [
+    {
+     "text": "The hero.",
+     "start": 11.03953608535751,
+     "end": 11.938494418690842
+    },
+    {
+     "text": "Orders extra hot, sweats through the whole game, says it's fine.",
+     "start": 12.305370197385976,
+     "end": 15.223036864052643
+    }
+   ],
+   "end": 15.223036864052643
+  },
+  {
+   "key": "t4",
+   "text": "The napkin guy. Twelve wings, forty napkins. Somehow still sauce on his jacket.",
+   "start": 15.636163324767788,
+   "sentences": [
+    {
+     "text": "The napkin guy.",
+     "start": 15.636163324767788,
+     "end": 16.64349665810112
+    },
+    {
+     "text": "Twelve wings, forty napkins.",
+     "start": 17.022749698111284,
+     "end": 18.930374698111283
+    },
+    {
+     "text": "Somehow still sauce on his jacket.",
+     "start": 19.17282496629327,
+     "end": 20.794908299626602
+    }
+   ],
+   "end": 20.794908299626602
+  },
+  {
+   "key": "t5",
+   "text": "The one who says I'm not even hungry. Then eats half of yours.",
+   "start": 21.177873582137238,
+   "sentences": [
+    {
+     "text": "The one who says I'm not even hungry.",
+     "start": 21.177873582137238,
+     "end": 22.49212358213724
+    },
+    {
+     "text": "Then eats half of yours.",
+     "start": 22.735265359458506,
+     "end": 23.970307026125173
+    }
+   ],
+   "end": 23.970307026125173
+  },
+  {
+   "key": "cta",
+   "text": "Tag the friend who steals your wings. I'm Chip. This is 716 After Dark.",
+   "start": 24.4278928009846,
+   "sentences": [
+    {
+     "text": "Tag the friend who steals your wings.",
+     "start": 24.4278928009846,
+     "end": 26.0058928009846
+    },
+    {
+     "text": "I'm Chip.",
+     "start": 26.252162844939726,
+     "end": 26.81149617827306
+    },
+    {
+     "text": "This is 716 After Dark.",
+     "start": 27.21813593062989,
+     "end": 29.772635930629892
+    }
+   ],
+   "end": 29.772635930629892
+  }
+ ],
+ "pills": {
+  "hook": "WHO ARE YOU?",
+  "t1": "THE RANCH LOYALIST",
+  "t2": "THE FLAT TRUTHER",
+  "t3": "THE EXTRA HOT HERO",
+  "t4": "THE NAPKIN GUY",
+  "t5": "NOT EVEN HUNGRY",
+  "cta": "716 AFTER DARK"
+ },
+ "voice": {
+  "exaggeration": 0.6,
+  "cfg": 0.4
+ }
+}
