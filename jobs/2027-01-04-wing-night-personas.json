@@ -1,0 +1,9 @@
+{"id":"2027-01-04-wing-night-personas","voice":{"exaggeration":0.6,"cfg":0.4},
+ "lines":[["hook","Okay! Which one are you at wing night?"],
+  ["t1","The ranch loyalist. Blue cheese is not welcome at this table. Do not bring it up."],
+  ["t2","The flat truther. Drums? Never heard of them."],
+  ["t3","The hero. Orders extra hot, sweats through the whole game, says it's fine."],
+  ["t4","The napkin guy. Twelve wings, forty napkins. Somehow still sauce on his jacket."],
+  ["t5","The one who says I'm not even hungry. Then eats half of yours."],
+  ["cta","Tag the friend who steals your wings. I'm Chip. This is 716 After Dark."]],
+ "pills":{"hook":"WHO ARE YOU?","t1":"THE RANCH LOYALIST","t2":"THE FLAT TRUTHER","t3":"THE EXTRA HOT HERO","t4":"THE NAPKIN GUY","t5":"NOT EVEN HUNGRY","cta":"716 AFTER DARK"}}
